@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-13 03:53 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **13** |
-| Share of all FIN citations | 0.04% |
-| Resolution rate (FIN resolved on own) | **30.8%** |
-| Routing rate (FIN routed to human) | 61.5% |
-| Abandon rate (customer abandoned) | 0.0% |
-| Resolved count | 4 |
-| Routed count | 8 |
-| Abandoned count | 0 |
-| Rated by customer | 1 convs |
-| Average rating | 5.00 / 5 |
-| Bad ratings (1-2) | 0 |
-| Good ratings (4-5) | 1 |
-| Avg FIN messages per conv | 11.5 |
-| Avg customer messages per conv | 17.5 |
-| First cited | 2025-12-12 07:37 UTC |
-| Last cited | 2026-05-13 16:25 UTC |
-
-## Description
-
-How to map a new payment option in the BackOffice with QuickBooks Online.
-
 ## Body
 
 ```html

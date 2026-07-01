@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-13 03:53 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **126** |
-| Share of all FIN citations | 0.39% |
-| Resolution rate (FIN resolved on own) | **59.5%** |
-| Routing rate (FIN routed to human) | 23.8% |
-| Abandon rate (customer abandoned) | 0.8% |
-| Resolved count | 75 |
-| Routed count | 30 |
-| Abandoned count | 1 |
-| Rated by customer | 12 convs |
-| Average rating | 4.25 / 5 |
-| Bad ratings (1-2) | 1 |
-| Good ratings (4-5) | 11 |
-| Avg FIN messages per conv | 14.5 |
-| Avg customer messages per conv | 10.5 |
-| First cited | 2025-11-20 07:09 UTC |
-| Last cited | 2026-05-19 04:08 UTC |
-
-## Description
-
-How to export sales data from StoreHub to SQL.
-
 ## Body
 
 ```html

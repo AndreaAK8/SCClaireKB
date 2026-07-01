@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-04-30 08:20 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **19** |
-| Share of all FIN citations | 0.06% |
-| Resolution rate (FIN resolved on own) | **42.1%** |
-| Routing rate (FIN routed to human) | 47.4% |
-| Abandon rate (customer abandoned) | 0.0% |
-| Resolved count | 8 |
-| Routed count | 9 |
-| Abandoned count | 0 |
-| Rated by customer | 0 convs |
-| Average rating | — / 5 |
-| Bad ratings (1-2) | 0 |
-| Good ratings (4-5) | 0 |
-| Avg FIN messages per conv | 16.0 |
-| Avg customer messages per conv | 14.2 |
-| First cited | 2025-12-01 05:16 UTC |
-| Last cited | 2026-05-07 01:01 UTC |
-
-## Description
-
-Learn how to connect your Google Business Profile and set up Google Review Management.
-
 ## Body
 
 ```html

@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-04-10 09:01 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **220** |
-| Share of all FIN citations | 0.69% |
-| Resolution rate (FIN resolved on own) | **64.5%** |
-| Routing rate (FIN routed to human) | 14.1% |
-| Abandon rate (customer abandoned) | 1.8% |
-| Resolved count | 142 |
-| Routed count | 31 |
-| Abandoned count | 4 |
-| Rated by customer | 24 convs |
-| Average rating | 4.58 / 5 |
-| Bad ratings (1-2) | 0 |
-| Good ratings (4-5) | 23 |
-| Avg FIN messages per conv | 13.6 |
-| Avg customer messages per conv | 8.5 |
-| First cited | 2025-11-21 07:32 UTC |
-| Last cited | 2026-05-20 09:04 UTC |
-
-## Description
-
-How to add, edit, and delete customer profiles, organize customers with tags, and view purchase history in BackOffice.
-
 ## Body
 
 ```html

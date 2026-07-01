@@ -12,14 +12,6 @@
 | Last updated in Intercom | 2026-03-13 03:59 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-_FIN has not cited this article in the last 6 months._
-
-## Description
-
-What a pre-order looks like in the BackOffice and Register, how to get notified of pre-orders, and getting ready for pre-orders.
-
 ## Body
 
 ```html

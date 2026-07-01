@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-11 05:50 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **28** |
-| Share of all FIN citations | 0.09% |
-| Resolution rate (FIN resolved on own) | **78.6%** |
-| Routing rate (FIN routed to human) | 10.7% |
-| Abandon rate (customer abandoned) | 0.0% |
-| Resolved count | 22 |
-| Routed count | 3 |
-| Abandoned count | 0 |
-| Rated by customer | 1 convs |
-| Average rating | 5.00 / 5 |
-| Bad ratings (1-2) | 0 |
-| Good ratings (4-5) | 1 |
-| Avg FIN messages per conv | 14.1 |
-| Avg customer messages per conv | 7.7 |
-| First cited | 2026-03-16 06:47 UTC |
-| Last cited | 2026-05-18 09:13 UTC |
-
-## Description
-
-Customers can now experience ordering takeaway items directly from their table while dining in.
-
 ## Body
 
 ```html

@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-11 05:45 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **35** |
-| Share of all FIN citations | 0.11% |
-| Resolution rate (FIN resolved on own) | **74.3%** |
-| Routing rate (FIN routed to human) | 8.6% |
-| Abandon rate (customer abandoned) | 0.0% |
-| Resolved count | 26 |
-| Routed count | 3 |
-| Abandoned count | 0 |
-| Rated by customer | 6 convs |
-| Average rating | 4.33 / 5 |
-| Bad ratings (1-2) | 1 |
-| Good ratings (4-5) | 5 |
-| Avg FIN messages per conv | 12.7 |
-| Avg customer messages per conv | 6.5 |
-| First cited | 2026-03-12 03:54 UTC |
-| Last cited | 2026-05-11 07:53 UTC |
-
-## Description
-
-Import produk ke dalam BackOffice anda menggunakan fail CSV.
-
 ## Body
 
 ```html

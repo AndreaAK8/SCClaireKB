@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-04-13 03:50 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **83** |
-| Share of all FIN citations | 0.26% |
-| Resolution rate (FIN resolved on own) | **53.0%** |
-| Routing rate (FIN routed to human) | 25.3% |
-| Abandon rate (customer abandoned) | 3.6% |
-| Resolved count | 44 |
-| Routed count | 21 |
-| Abandoned count | 3 |
-| Rated by customer | 8 convs |
-| Average rating | 4.50 / 5 |
-| Bad ratings (1-2) | 1 |
-| Good ratings (4-5) | 7 |
-| Avg FIN messages per conv | 15.2 |
-| Avg customer messages per conv | 11.5 |
-| First cited | 2025-11-20 06:51 UTC |
-| Last cited | 2026-05-19 07:49 UTC |
-
-## Description
-
-How to purchase SMS credits, send bulk SMS, set up one-time SMS campaigns, and view SMS insights in BackOffice.
-
 ## Body
 
 ```html

@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-13 03:53 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **30** |
-| Share of all FIN citations | 0.09% |
-| Resolution rate (FIN resolved on own) | **46.7%** |
-| Routing rate (FIN routed to human) | 40.0% |
-| Abandon rate (customer abandoned) | 0.0% |
-| Resolved count | 14 |
-| Routed count | 12 |
-| Abandoned count | 0 |
-| Rated by customer | 2 convs |
-| Average rating | 5.00 / 5 |
-| Bad ratings (1-2) | 0 |
-| Good ratings (4-5) | 2 |
-| Avg FIN messages per conv | 10.5 |
-| Avg customer messages per conv | 11.7 |
-| First cited | 2025-12-03 15:07 UTC |
-| Last cited | 2026-05-15 07:31 UTC |
-
-## Description
-
-How to import and export unmatched products for QuickBooks Online integration.
-
 ## Body
 
 ```html

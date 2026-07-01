@@ -12,14 +12,6 @@
 | Last updated in Intercom | 2026-03-13 03:58 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-_FIN has not cited this article in the last 6 months._
-
-## Description
-
-How to set up your barcode scanner, switch modes, pair it with your iPad, and reset the scanner.
-
 ## Body
 
 ```html

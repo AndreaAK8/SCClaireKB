@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2025-08-19 06:56 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **153** |
-| Share of all FIN citations | 0.48% |
-| Resolution rate (FIN resolved on own) | **75.2%** |
-| Routing rate (FIN routed to human) | 13.7% |
-| Abandon rate (customer abandoned) | 0.7% |
-| Resolved count | 115 |
-| Routed count | 21 |
-| Abandoned count | 1 |
-| Rated by customer | 17 convs |
-| Average rating | 4.35 / 5 |
-| Bad ratings (1-2) | 1 |
-| Good ratings (4-5) | 16 |
-| Avg FIN messages per conv | 13.1 |
-| Avg customer messages per conv | 8.3 |
-| First cited | 2025-11-20 12:17 UTC |
-| Last cited | 2026-05-14 06:20 UTC |
-
-## Description
-
-Learn how StoreHub POS now requires manager approval for special discounts, helping you control who can apply them.
-
 ## Body
 
 ```html

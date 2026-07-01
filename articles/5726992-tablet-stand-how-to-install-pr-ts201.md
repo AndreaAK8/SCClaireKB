@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-13 03:52 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **2** |
-| Share of all FIN citations | 0.01% |
-| Resolution rate (FIN resolved on own) | **0.0%** |
-| Routing rate (FIN routed to human) | 100.0% |
-| Abandon rate (customer abandoned) | 0.0% |
-| Resolved count | 0 |
-| Routed count | 2 |
-| Abandoned count | 0 |
-| Rated by customer | 0 convs |
-| Average rating | — / 5 |
-| Bad ratings (1-2) | 0 |
-| Good ratings (4-5) | 0 |
-| Avg FIN messages per conv | 27.0 |
-| Avg customer messages per conv | 27.5 |
-| First cited | 2026-02-10 08:35 UTC |
-| Last cited | 2026-04-23 02:05 UTC |
-
-## Description
-
-Learn how to install the PR-TS201 iPad stand.
-
 ## Body
 
 ```html

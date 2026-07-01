@@ -7,7 +7,7 @@
 | Path | What it is |
 |---|---|
 | `README.md` | Brief for Raegel's Claude Code — audience, guardrails, how to use. |
-| `articles/` | **715 published English** help-centre articles. Each file = title + metadata + FIN performance metrics + full body. The raw source of truth. |
+| `articles/` | **715 published English** help-centre articles. Each file = title + metadata + full body. The raw source of truth. |
 | `starting-cut/` | *Optional.* A first curated pass — **154 prospect-facing feature descriptions** (markdown + `features.json`), with pricing already stripped. A head-start, ignorable. |
 
 ## Guardrails baked into the brief
@@ -42,4 +42,4 @@
 
 - Snapshot cached **2026-05-21**; each article file links to its live care.storehub.com version (always current).
 - **English + published only.** 1,077 draft/unpublished articles were excluded on purpose (not live).
-- Each article carries **FIN metrics** (times cited, resolution rate) — useful only as priority hints, not answers.
+- Internal FIN performance analytics were **stripped** from the article files — only the public article content remains.

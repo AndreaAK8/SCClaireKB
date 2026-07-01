@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-13 03:53 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **52** |
-| Share of all FIN citations | 0.16% |
-| Resolution rate (FIN resolved on own) | **48.1%** |
-| Routing rate (FIN routed to human) | 34.6% |
-| Abandon rate (customer abandoned) | 0.0% |
-| Resolved count | 25 |
-| Routed count | 18 |
-| Abandoned count | 0 |
-| Rated by customer | 7 convs |
-| Average rating | 4.71 / 5 |
-| Bad ratings (1-2) | 0 |
-| Good ratings (4-5) | 7 |
-| Avg FIN messages per conv | 12.4 |
-| Avg customer messages per conv | 11.0 |
-| First cited | 2025-11-20 08:34 UTC |
-| Last cited | 2026-05-19 09:36 UTC |
-
-## Description
-
-Map the payment methods, tax codes, and accounts between StoreHub and Xero.
-
 ## Body
 
 ```html

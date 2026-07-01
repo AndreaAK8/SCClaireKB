@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-04-10 09:04 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **240** |
-| Share of all FIN citations | 0.75% |
-| Resolution rate (FIN resolved on own) | **60.8%** |
-| Routing rate (FIN routed to human) | 22.9% |
-| Abandon rate (customer abandoned) | 0.4% |
-| Resolved count | 146 |
-| Routed count | 55 |
-| Abandoned count | 1 |
-| Rated by customer | 21 convs |
-| Average rating | 4.29 / 5 |
-| Bad ratings (1-2) | 2 |
-| Good ratings (4-5) | 18 |
-| Avg FIN messages per conv | 12.6 |
-| Avg customer messages per conv | 9.0 |
-| First cited | 2025-11-20 05:19 UTC |
-| Last cited | 2026-05-20 05:49 UTC |
-
-## Description
-
-How to import customer information using a CSV file, update customer records in bulk, and export your customer list from BackOffice.
-
 ## Body
 
 ```html

@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-11 05:49 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **9** |
-| Share of all FIN citations | 0.03% |
-| Resolution rate (FIN resolved on own) | **22.2%** |
-| Routing rate (FIN routed to human) | 33.3% |
-| Abandon rate (customer abandoned) | 11.1% |
-| Resolved count | 2 |
-| Routed count | 3 |
-| Abandoned count | 1 |
-| Rated by customer | 2 convs |
-| Average rating | 4.50 / 5 |
-| Bad ratings (1-2) | 0 |
-| Good ratings (4-5) | 2 |
-| Avg FIN messages per conv | 11.9 |
-| Avg customer messages per conv | 10.7 |
-| First cited | 2025-12-14 07:20 UTC |
-| Last cited | 2026-04-17 05:13 UTC |
-
-## Description
-
-Learn how to view the performance of your Boost Google Reviews campaigns.
-
 ## Body
 
 ```html

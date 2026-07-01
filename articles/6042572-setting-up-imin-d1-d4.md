@@ -12,14 +12,6 @@
 | Last updated in Intercom | 2026-03-13 03:58 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-_FIN has not cited this article in the last 6 months._
-
-## Description
-
-Basic information and how to use the iMin D1 and D4
-
 ## Body
 
 ```html

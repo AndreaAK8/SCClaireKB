@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-11 05:46 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **10** |
-| Share of all FIN citations | 0.03% |
-| Resolution rate (FIN resolved on own) | **80.0%** |
-| Routing rate (FIN routed to human) | 20.0% |
-| Abandon rate (customer abandoned) | 0.0% |
-| Resolved count | 8 |
-| Routed count | 2 |
-| Abandoned count | 0 |
-| Rated by customer | 2 convs |
-| Average rating | 4.50 / 5 |
-| Bad ratings (1-2) | 0 |
-| Good ratings (4-5) | 2 |
-| Avg FIN messages per conv | 18.7 |
-| Avg customer messages per conv | 14.4 |
-| First cited | 2026-04-03 00:30 UTC |
-| Last cited | 2026-05-07 11:01 UTC |
-
-## Description
-
-Garis Panduan tentang cara menampilkan promosi pada Beep QR.
-
 ## Body
 
 ```html

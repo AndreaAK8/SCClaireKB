@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-11 05:50 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **22** |
-| Share of all FIN citations | 0.07% |
-| Resolution rate (FIN resolved on own) | **72.7%** |
-| Routing rate (FIN routed to human) | 18.2% |
-| Abandon rate (customer abandoned) | 0.0% |
-| Resolved count | 16 |
-| Routed count | 4 |
-| Abandoned count | 0 |
-| Rated by customer | 2 convs |
-| Average rating | 4.50 / 5 |
-| Bad ratings (1-2) | 0 |
-| Good ratings (4-5) | 2 |
-| Avg FIN messages per conv | 14.1 |
-| Avg customer messages per conv | 7.8 |
-| First cited | 2026-03-17 07:44 UTC |
-| Last cited | 2026-05-11 08:08 UTC |
-
-## Description
-
-Guideline on how different types of promotions works and how to activate promotions for QR Order and Pay
-
 ## Body
 
 ```html

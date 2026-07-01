@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-13 03:52 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **43** |
-| Share of all FIN citations | 0.13% |
-| Resolution rate (FIN resolved on own) | **41.9%** |
-| Routing rate (FIN routed to human) | 51.2% |
-| Abandon rate (customer abandoned) | 0.0% |
-| Resolved count | 18 |
-| Routed count | 22 |
-| Abandoned count | 0 |
-| Rated by customer | 3 convs |
-| Average rating | 3.00 / 5 |
-| Bad ratings (1-2) | 1 |
-| Good ratings (4-5) | 1 |
-| Avg FIN messages per conv | 11.8 |
-| Avg customer messages per conv | 10.9 |
-| First cited | 2025-11-24 01:06 UTC |
-| Last cited | 2026-05-07 03:22 UTC |
-
-## Description
-
-How to submit your sales data or CTO at malls using SH Connector.
-
 ## Body
 
 ```html

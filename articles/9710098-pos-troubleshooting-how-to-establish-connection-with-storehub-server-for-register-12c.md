@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-11 05:51 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **4** |
-| Share of all FIN citations | 0.01% |
-| Resolution rate (FIN resolved on own) | **25.0%** |
-| Routing rate (FIN routed to human) | 50.0% |
-| Abandon rate (customer abandoned) | 0.0% |
-| Resolved count | 1 |
-| Routed count | 2 |
-| Abandoned count | 0 |
-| Rated by customer | 0 convs |
-| Average rating | — / 5 |
-| Bad ratings (1-2) | 0 |
-| Good ratings (4-5) | 0 |
-| Avg FIN messages per conv | 9.8 |
-| Avg customer messages per conv | 12.0 |
-| First cited | 2026-03-12 05:43 UTC |
-| Last cited | 2026-05-13 04:51 UTC |
-
-## Description
-
-Learn how to establish connection with Register 12c
-
 ## Body
 
 ```html

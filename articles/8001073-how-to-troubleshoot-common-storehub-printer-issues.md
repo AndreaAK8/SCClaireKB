@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-04-08 09:52 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **694** |
-| Share of all FIN citations | 2.17% |
-| Resolution rate (FIN resolved on own) | **55.5%** |
-| Routing rate (FIN routed to human) | 29.5% |
-| Abandon rate (customer abandoned) | 0.9% |
-| Resolved count | 385 |
-| Routed count | 205 |
-| Abandoned count | 6 |
-| Rated by customer | 76 convs |
-| Average rating | 4.16 / 5 |
-| Bad ratings (1-2) | 8 |
-| Good ratings (4-5) | 62 |
-| Avg FIN messages per conv | 12.3 |
-| Avg customer messages per conv | 10.8 |
-| First cited | 2025-11-21 00:10 UTC |
-| Last cited | 2026-05-20 14:09 UTC |
-
-## Description
-
-How to reset your printer, reconfigure it and set fixed IP on your Android Register.
-
 ## Body
 
 ```html

@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-13 03:53 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **172** |
-| Share of all FIN citations | 0.54% |
-| Resolution rate (FIN resolved on own) | **62.8%** |
-| Routing rate (FIN routed to human) | 20.3% |
-| Abandon rate (customer abandoned) | 0.0% |
-| Resolved count | 108 |
-| Routed count | 35 |
-| Abandoned count | 0 |
-| Rated by customer | 18 convs |
-| Average rating | 3.94 / 5 |
-| Bad ratings (1-2) | 2 |
-| Good ratings (4-5) | 13 |
-| Avg FIN messages per conv | 10.9 |
-| Avg customer messages per conv | 7.1 |
-| First cited | 2025-11-21 07:32 UTC |
-| Last cited | 2026-05-20 16:04 UTC |
-
-## Description
-
-How to integrate Financio with StoreHub, and where to find your transactions in Financio and StoreHub.
-
 ## Body
 
 ```html

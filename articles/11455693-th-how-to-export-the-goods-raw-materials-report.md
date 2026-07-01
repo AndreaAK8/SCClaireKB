@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-04-21 04:30 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **238** |
-| Share of all FIN citations | 0.74% |
-| Resolution rate (FIN resolved on own) | **59.7%** |
-| Routing rate (FIN routed to human) | 18.5% |
-| Abandon rate (customer abandoned) | 1.3% |
-| Resolved count | 142 |
-| Routed count | 44 |
-| Abandoned count | 3 |
-| Rated by customer | 26 convs |
-| Average rating | 4.19 / 5 |
-| Bad ratings (1-2) | 3 |
-| Good ratings (4-5) | 21 |
-| Avg FIN messages per conv | 12.9 |
-| Avg customer messages per conv | 8.2 |
-| First cited | 2025-11-20 04:22 UTC |
-| Last cited | 2026-05-19 07:02 UTC |
-
-## Description
-
-How to grant access, export, and read the Thailand Goods & Raw Materials report required by the Thailand Revenue Code.
-
 ## Body
 
 ```html

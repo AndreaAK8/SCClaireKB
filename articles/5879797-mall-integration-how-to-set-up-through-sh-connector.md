@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-13 03:57 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **74** |
-| Share of all FIN citations | 0.23% |
-| Resolution rate (FIN resolved on own) | **50.0%** |
-| Routing rate (FIN routed to human) | 41.9% |
-| Abandon rate (customer abandoned) | 1.4% |
-| Resolved count | 37 |
-| Routed count | 31 |
-| Abandoned count | 1 |
-| Rated by customer | 2 convs |
-| Average rating | 4.50 / 5 |
-| Bad ratings (1-2) | 0 |
-| Good ratings (4-5) | 2 |
-| Avg FIN messages per conv | 11.7 |
-| Avg customer messages per conv | 11.2 |
-| First cited | 2025-11-22 03:47 UTC |
-| Last cited | 2026-05-12 03:19 UTC |
-
-## Description
-
-Setup SH Connector app to integrate your sales information.
-
 ## Body
 
 ```html

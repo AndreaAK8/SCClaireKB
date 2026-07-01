@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-13 03:52 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **398** |
-| Share of all FIN citations | 1.24% |
-| Resolution rate (FIN resolved on own) | **57.8%** |
-| Routing rate (FIN routed to human) | 24.9% |
-| Abandon rate (customer abandoned) | 1.3% |
-| Resolved count | 230 |
-| Routed count | 99 |
-| Abandoned count | 5 |
-| Rated by customer | 18 convs |
-| Average rating | 4.39 / 5 |
-| Bad ratings (1-2) | 1 |
-| Good ratings (4-5) | 16 |
-| Avg FIN messages per conv | 12.6 |
-| Avg customer messages per conv | 10.1 |
-| First cited | 2025-11-20 01:58 UTC |
-| Last cited | 2026-05-20 15:28 UTC |
-
-## Description
-
-Guides on additional features to be compliant with requirements from Bureau Of Internal Revenue for your store and setting up receipts.
-
 ## Body
 
 ```html

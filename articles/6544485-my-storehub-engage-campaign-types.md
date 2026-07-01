@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-05-06 06:46 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **49** |
-| Share of all FIN citations | 0.15% |
-| Resolution rate (FIN resolved on own) | **67.3%** |
-| Routing rate (FIN routed to human) | 10.2% |
-| Abandon rate (customer abandoned) | 2.0% |
-| Resolved count | 33 |
-| Routed count | 5 |
-| Abandoned count | 1 |
-| Rated by customer | 2 convs |
-| Average rating | 2.50 / 5 |
-| Bad ratings (1-2) | 1 |
-| Good ratings (4-5) | 0 |
-| Avg FIN messages per conv | 15.0 |
-| Avg customer messages per conv | 7.8 |
-| First cited | 2025-12-01 04:50 UTC |
-| Last cited | 2026-05-20 02:04 UTC |
-
-## Description
-
-Learn how our automated SMS campaign can help boost your business.
-
 ## Body
 
 ```html

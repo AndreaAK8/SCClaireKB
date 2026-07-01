@@ -12,27 +12,6 @@
 | Last updated in Intercom | 2026-03-13 03:58 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **41** |
-| Share of all FIN citations | 0.13% |
-| Resolution rate (FIN resolved on own) | **61.0%** |
-| Routing rate (FIN routed to human) | 24.4% |
-| Abandon rate (customer abandoned) | 0.0% |
-| Resolved count | 25 |
-| Routed count | 10 |
-| Abandoned count | 0 |
-| Rated by customer | 7 convs |
-| Average rating | 3.57 / 5 |
-| Bad ratings (1-2) | 2 |
-| Good ratings (4-5) | 4 |
-| Avg FIN messages per conv | 12.0 |
-| Avg customer messages per conv | 6.9 |
-| First cited | 2026-03-14 06:25 UTC |
-| Last cited | 2026-05-20 13:46 UTC |
-
 ## Body
 
 ```html

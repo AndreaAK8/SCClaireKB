@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-04-30 08:21 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **13** |
-| Share of all FIN citations | 0.04% |
-| Resolution rate (FIN resolved on own) | **84.6%** |
-| Routing rate (FIN routed to human) | 15.4% |
-| Abandon rate (customer abandoned) | 0.0% |
-| Resolved count | 11 |
-| Routed count | 2 |
-| Abandoned count | 0 |
-| Rated by customer | 1 convs |
-| Average rating | 1.00 / 5 |
-| Bad ratings (1-2) | 1 |
-| Good ratings (4-5) | 0 |
-| Avg FIN messages per conv | 15.3 |
-| Avg customer messages per conv | 10.2 |
-| First cited | 2025-12-01 07:51 UTC |
-| Last cited | 2026-03-05 08:27 UTC |
-
-## Description
-
-Discover how to analyze your Google Reviews to understand what customers love, what needs improvement, and how to turn feedback into actionable insights.
-
 ## Body
 
 ```html

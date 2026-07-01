@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-13 03:53 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **39** |
-| Share of all FIN citations | 0.12% |
-| Resolution rate (FIN resolved on own) | **53.8%** |
-| Routing rate (FIN routed to human) | 23.1% |
-| Abandon rate (customer abandoned) | 2.6% |
-| Resolved count | 21 |
-| Routed count | 9 |
-| Abandoned count | 1 |
-| Rated by customer | 6 convs |
-| Average rating | 4.17 / 5 |
-| Bad ratings (1-2) | 1 |
-| Good ratings (4-5) | 5 |
-| Avg FIN messages per conv | 11.7 |
-| Avg customer messages per conv | 9.2 |
-| First cited | 2025-12-01 07:34 UTC |
-| Last cited | 2026-05-14 23:56 UTC |
-
-## Description
-
-An introduction to QuickBooks Online integration.
-
 ## Body
 
 ```html

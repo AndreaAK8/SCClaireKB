@@ -12,14 +12,6 @@
 | Last updated in Intercom | 2026-03-11 05:45 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-_FIN has not cited this article in the last 6 months._
-
-## Description
-
-What a domain name is, why you need to host a domain name, and how to choose and purchase a domain name for your site.
-
 ## Body
 
 ```html

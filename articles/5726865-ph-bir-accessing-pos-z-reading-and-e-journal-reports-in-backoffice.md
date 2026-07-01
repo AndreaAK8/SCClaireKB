@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-13 03:52 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **448** |
-| Share of all FIN citations | 1.40% |
-| Resolution rate (FIN resolved on own) | **65.0%** |
-| Routing rate (FIN routed to human) | 15.4% |
-| Abandon rate (customer abandoned) | 1.3% |
-| Resolved count | 291 |
-| Routed count | 69 |
-| Abandoned count | 6 |
-| Rated by customer | 36 convs |
-| Average rating | 4.19 / 5 |
-| Bad ratings (1-2) | 3 |
-| Good ratings (4-5) | 26 |
-| Avg FIN messages per conv | 12.0 |
-| Avg customer messages per conv | 8.6 |
-| First cited | 2025-11-20 03:20 UTC |
-| Last cited | 2026-05-20 13:33 UTC |
-
-## Description
-
-Learn how to view and download your BIR-required reports like POS Daily/Monthly, Z-Reading, and E-Journal directly from your BackOffice.
-
 ## Body
 
 ```html

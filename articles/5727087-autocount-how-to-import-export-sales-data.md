@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-13 03:53 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **27** |
-| Share of all FIN citations | 0.08% |
-| Resolution rate (FIN resolved on own) | **66.7%** |
-| Routing rate (FIN routed to human) | 14.8% |
-| Abandon rate (customer abandoned) | 0.0% |
-| Resolved count | 18 |
-| Routed count | 4 |
-| Abandoned count | 0 |
-| Rated by customer | 2 convs |
-| Average rating | 3.50 / 5 |
-| Bad ratings (1-2) | 1 |
-| Good ratings (4-5) | 1 |
-| Avg FIN messages per conv | 10.7 |
-| Avg customer messages per conv | 7.3 |
-| First cited | 2025-11-20 04:25 UTC |
-| Last cited | 2026-05-15 15:11 UTC |
-
-## Description
-
-How to import and export sales data between AutoCount and StoreHub.
-
 ## Body
 
 ```html

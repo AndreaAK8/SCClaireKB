@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-11 05:49 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **27** |
-| Share of all FIN citations | 0.08% |
-| Resolution rate (FIN resolved on own) | **44.4%** |
-| Routing rate (FIN routed to human) | 25.9% |
-| Abandon rate (customer abandoned) | 3.7% |
-| Resolved count | 12 |
-| Routed count | 7 |
-| Abandoned count | 1 |
-| Rated by customer | 6 convs |
-| Average rating | 4.17 / 5 |
-| Bad ratings (1-2) | 0 |
-| Good ratings (4-5) | 4 |
-| Avg FIN messages per conv | 12.2 |
-| Avg customer messages per conv | 8.5 |
-| First cited | 2025-11-27 01:42 UTC |
-| Last cited | 2026-05-15 11:40 UTC |
-
-## Description
-
-Alert customers when their Beep Cashback vouchers are expiring
-
 ## Body
 
 ```html

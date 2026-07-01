@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-11 05:50 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **18** |
-| Share of all FIN citations | 0.06% |
-| Resolution rate (FIN resolved on own) | **61.1%** |
-| Routing rate (FIN routed to human) | 27.8% |
-| Abandon rate (customer abandoned) | 0.0% |
-| Resolved count | 11 |
-| Routed count | 5 |
-| Abandoned count | 0 |
-| Rated by customer | 2 convs |
-| Average rating | 4.50 / 5 |
-| Bad ratings (1-2) | 0 |
-| Good ratings (4-5) | 2 |
-| Avg FIN messages per conv | 17.3 |
-| Avg customer messages per conv | 9.8 |
-| First cited | 2026-03-15 02:10 UTC |
-| Last cited | 2026-05-18 09:23 UTC |
-
-## Description
-
-Allow your customers to place QR Order and Pay orders without logging in.
-
 ## Body
 
 ```html

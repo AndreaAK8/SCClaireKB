@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-13 03:57 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **164** |
-| Share of all FIN citations | 0.51% |
-| Resolution rate (FIN resolved on own) | **68.3%** |
-| Routing rate (FIN routed to human) | 15.2% |
-| Abandon rate (customer abandoned) | 0.6% |
-| Resolved count | 112 |
-| Routed count | 25 |
-| Abandoned count | 1 |
-| Rated by customer | 16 convs |
-| Average rating | 4.38 / 5 |
-| Bad ratings (1-2) | 1 |
-| Good ratings (4-5) | 14 |
-| Avg FIN messages per conv | 11.9 |
-| Avg customer messages per conv | 7.1 |
-| First cited | 2026-03-13 04:56 UTC |
-| Last cited | 2026-05-19 09:03 UTC |
-
-## Description
-
-How to check transaction history through Android & iPad POS.
-
 ## Body
 
 ```html

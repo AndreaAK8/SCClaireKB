@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-11 05:49 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **236** |
-| Share of all FIN citations | 0.74% |
-| Resolution rate (FIN resolved on own) | **65.7%** |
-| Routing rate (FIN routed to human) | 17.8% |
-| Abandon rate (customer abandoned) | 0.8% |
-| Resolved count | 155 |
-| Routed count | 42 |
-| Abandoned count | 2 |
-| Rated by customer | 18 convs |
-| Average rating | 4.50 / 5 |
-| Bad ratings (1-2) | 0 |
-| Good ratings (4-5) | 17 |
-| Avg FIN messages per conv | 12.6 |
-| Avg customer messages per conv | 8.3 |
-| First cited | 2025-11-21 03:07 UTC |
-| Last cited | 2026-05-19 08:22 UTC |
-
-## Description
-
-Guidelines for configuring tax and product settings associated with the Bureau of Internal Revenue (BIR)
-
 ## Body
 
 ```html

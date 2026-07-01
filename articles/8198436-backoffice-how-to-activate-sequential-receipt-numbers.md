@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-11 05:49 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **6** |
-| Share of all FIN citations | 0.02% |
-| Resolution rate (FIN resolved on own) | **66.7%** |
-| Routing rate (FIN routed to human) | 0.0% |
-| Abandon rate (customer abandoned) | 0.0% |
-| Resolved count | 4 |
-| Routed count | 0 |
-| Abandoned count | 0 |
-| Rated by customer | 0 convs |
-| Average rating | — / 5 |
-| Bad ratings (1-2) | 0 |
-| Good ratings (4-5) | 0 |
-| Avg FIN messages per conv | 26.8 |
-| Avg customer messages per conv | 12.2 |
-| First cited | 2026-04-12 05:48 UTC |
-| Last cited | 2026-05-16 23:37 UTC |
-
-## Description
-
-Learn how to set up your receipt for it to run sequentially.
-
 ## Body
 
 ```html

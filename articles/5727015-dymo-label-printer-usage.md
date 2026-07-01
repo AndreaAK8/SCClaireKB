@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-13 03:53 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **12** |
-| Share of all FIN citations | 0.04% |
-| Resolution rate (FIN resolved on own) | **83.3%** |
-| Routing rate (FIN routed to human) | 0.0% |
-| Abandon rate (customer abandoned) | 0.0% |
-| Resolved count | 10 |
-| Routed count | 0 |
-| Abandoned count | 0 |
-| Rated by customer | 1 convs |
-| Average rating | 5.00 / 5 |
-| Bad ratings (1-2) | 0 |
-| Good ratings (4-5) | 1 |
-| Avg FIN messages per conv | 10.8 |
-| Avg customer messages per conv | 4.7 |
-| First cited | 2026-03-27 02:45 UTC |
-| Last cited | 2026-05-20 11:38 UTC |
-
-## Description
-
-Learn how to use DYMO Label Printer
-
 ## Body
 
 ```html

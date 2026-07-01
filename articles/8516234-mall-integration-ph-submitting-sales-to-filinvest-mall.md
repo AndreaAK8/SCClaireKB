@@ -12,31 +12,6 @@
 | Last updated in Intercom | 2026-03-11 05:50 UTC |
 | Cached at | 2026-05-21 11:47 UTC |
 
-## FIN performance (last 6 months)
-
-| Metric | Value |
-|---|---|
-| Times cited by FIN | **29** |
-| Share of all FIN citations | 0.09% |
-| Resolution rate (FIN resolved on own) | **48.3%** |
-| Routing rate (FIN routed to human) | 41.4% |
-| Abandon rate (customer abandoned) | 0.0% |
-| Resolved count | 14 |
-| Routed count | 12 |
-| Abandoned count | 0 |
-| Rated by customer | 0 convs |
-| Average rating | — / 5 |
-| Bad ratings (1-2) | 0 |
-| Good ratings (4-5) | 0 |
-| Avg FIN messages per conv | 13.7 |
-| Avg customer messages per conv | 12.6 |
-| First cited | 2025-11-20 04:00 UTC |
-| Last cited | 2026-05-16 23:37 UTC |
-
-## Description
-
-Here is how to upload sales reports to Filinvest Tenant Sales Portal. This is only needed if your business operates in Filinvest malls.
-
 ## Body
 
 ```html
