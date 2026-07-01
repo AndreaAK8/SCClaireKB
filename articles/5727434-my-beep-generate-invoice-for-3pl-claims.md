@@ -1,0 +1,23 @@
+# [MY] Beep : Generate Invoice for 3PL Claims
+
+## Article metadata
+
+| Field | Value |
+|---|---|
+| Article ID | `5727434` |
+| Public URL | https://care.storehub.com/en/articles/5727434-my-beep-generate-invoice-for-3pl-claims |
+| State | **published** |
+| Locale | en |
+| Created in Intercom | 2021-11-12 09:34 UTC |
+| Last updated in Intercom | 2026-03-13 03:55 UTC |
+| Cached at | 2026-05-21 11:47 UTC |
+
+## FIN performance (last 6 months)
+
+_FIN has not cited this article in the last 6 months._
+
+## Body
+
+```html
+<p><b>Effective Date: </b>24-Feb-2021</p><p><b>Prepa</b><b>red by: </b>Brenda Chan</p><p><b>Purpose and Scope</b></p><ul><li><p>The purpose of this article is to guide how to generate invoice to send to 3PL when requesting for claims as compensation for Beep Delivery orders</p></li><li><p>This activity applies to <b>MALAYSIA ONLY</b>.</p></li></ul><p><b>Responsibilities</b></p><ul><li><p>Players servicing Beep merchants or customers will be utilizing this article.</p></li><li><p>This article is owned by Customer Service Team Lead.</p></li></ul><p><b>Definition</b></p><p><b>3PL </b><b>:</b> 3rd Party Logistics</p><p><b>Procedure</b></p><p><b>1.</b><b> Invoice</b> will be required if the adjustment amount needs to be compensated by 3PL.</p><p><b>2. </b>To obtain the amount to claim, calculate the amount from <a href="https://support.storehub.com/hc/en-us/articles/360062976113" target="_blank" class="intercom-content-link">IST Payout Adjustment. Refer guide here.</a></p><p><b>3.</b> Use the <a href="https://invoice-generator.com/#/2" target="_blank" class="intercom-content-link">Invoice generator here</a>. Fill in the Zendesk Number, Logistics Partner, Amount, and Remarks in the <a href="https://docs.google.com/spreadsheets/d/1JgDaKfMHyvahzdYu-FlsA--z7Ga9xy4WWjV31awH_Wo/edit#gid=140111282" target="_blank" class="intercom-content-link">"<b>Invoice/Claims(3PL)</b>" tab here</a>.</p><p><b>4.</b> Fill in details in the <a href="https://invoice-generator.com/#/2" target="_blank" class="intercom-content-link">Invoice generator</a>. Ensure the Currency is set to <b>Malaysia Ringgit RM</b>. Then <b>Download the Invoice</b> and send to 3PL.</p><div class="intercom-interblocks-table-container"><table role="presentation"><tbody><tr><td><p><b>+Add Your Logo</b></p></td><td><p><a href="https://drive.google.com/file/d/1TG9ByYe2W8scs8YOUYq0FmZFOkVCW8Jz/view?usp=sharing" target="_blank" class="intercom-content-link">Download StoreHub Logo here</a></p></td></tr><tr><td><p><b>Who is this invoice from?</b></p></td><td><p><b>StoreHub</b><br>Level 7, KYM Tower, 8, Jalan PJU 7/6, Mutiara<br>Damansara, 47800 Petaling Jaya, Selangor, Malaysia</p></td></tr><tr><td><p><b>Who is this invoice to?</b></p></td><td><p><b>Mr.Speedy</b><br>UnionSpace Bangsar,<br>29-07, Jalan Riong, Bangsar, 59100 Kuala Lumpur,<br>Wilayah Persekutuan Kuala Lumpur, Malaysia.</p><p><b>Lalamove Sdn Bhd</b><br>No 32, Jalan 16/1, Seksyen 16,<br>46350 Petaling Jaya, Selangor, Malaysia.</p><p><b>ETERNAL METEOR SDN BHD.</b><br>NO 52, 1ST FLOOR<br>JLN SS 21/58, DAMANSARA UTAMA<br>47400 PETALING JAYA<br>SELANGOR DARUL EHSAN<br>MALAYSIA</p></td></tr><tr><td><p><b>#</b></p></td><td><p><i><a href="https://docs.google.com/spreadsheets/d/1JgDaKfMHyvahzdYu-FlsA--z7Ga9xy4WWjV31awH_Wo/edit#gid=140111282" target="_blank" class="intercom-content-link">{following rolling invoice number}</a></i></p></td></tr><tr><td><p><b>Date</b></p></td><td><p><i>{today's date}</i></p></td></tr><tr><td><p><b>Payment Terms</b></p></td><td><p>7 days</p></td></tr><tr><td><p><b>Due Date</b></p></td><td><p><i>{date 7 days later}</i></p></td></tr><tr><td><p><b>Item Description 1</b></p></td><td><p><b>Claim for :</b> <i>{reason}<br></i><b>Receipt Number :</b> <i>{Beep Order Number}<br></i><b>Order ID :</b> <i>{3PL Job ID}</i></p><p><i><b>Quantity : </b></i><i>1<br></i><i><b>Rate :</b></i><i> RM0</i></p></td></tr><tr><td><p><b>Item Description 2</b></p><p><b>(click + Line Item)</b></p></td><td><p><b>Food Item :</b> RMxx.xx or <b>Order Item :</b> RMxx.xx</p><p><i><b>Quantity : </b></i><i>1<br></i><i><b>Rate :</b></i><i> RMxx.xx</i></p></td></tr></tbody></table></div><p><a href="#Return" target="_blank" class="intercom-content-link"><i>(Return to top)</i></a></p><p><b>Revision History</b></p><div class="intercom-interblocks-table-container"><table role="presentation"><tbody><tr><td><p><b>Revision Date</b></p></td><td><p><b>Section</b></p></td><td><p><b>Details of Change</b></p></td></tr><tr><td><p>24-Feb-2021</p></td><td><p>NEW</p></td><td></td></tr><tr><td><p>16-Jul-2021</p></td><td><p>-</p></td><td><p>Remove CCF</p></td></tr></tbody></table></div><p><a href="#Return" target="_blank" class="intercom-content-link"><i>(Return to top)</i></a></p>
+```

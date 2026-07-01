@@ -1,0 +1,1084 @@
+{
+  "note": "Pricing-free, prospect-facing StoreHub feature descriptions for the Claire Sales Coordinator bot. Source: care.storehub.com overview blurbs. Do NOT expose pricing.",
+  "count": 154,
+  "features": [
+    {
+      "feature": "[PH] How to Get Started with POS and BackOffice (F&B)",
+      "category": "Getting Started",
+      "who_its_for": "StoreHub F&B merchants in the Philippines who want a complete video walkthrough for setting up their BackOffice, POS, and QR Order & Pay.",
+      "what_it_does": "This article contains step-by-step video guides tailored for Philippine F&B merchants. Each section includes timestamps and links to related KB articles for more detailed information.",
+      "learn_more_url": "https://care.storehub.com/en/articles/10090072-ph-how-to-get-started-with-pos-and-backoffice-f-b"
+    },
+    {
+      "feature": "[PH] How to Get Started with POS and BackOffice (Retail)",
+      "category": "Getting Started",
+      "who_its_for": "StoreHub retail merchants in the Philippines who want a complete video walkthrough for setting up their BackOffice and POS.",
+      "what_it_does": "This article contains step-by-step video guides tailored for Philippine retail merchants. Each section includes timestamps and links to related KB articles for more detailed information.",
+      "learn_more_url": "https://care.storehub.com/en/articles/10090087-ph-how-to-get-started-with-pos-and-backoffice-retail"
+    },
+    {
+      "feature": "How to Get Started with Food Delivery Integrations (FoodPanda, ShopeeFood, GrabFood)",
+      "category": "Getting Started",
+      "who_its_for": "StoreHub merchants using the POS system in F&B or retail environments who want to connect their store to food delivery platforms like FoodPanda, ShopeeFood, or GrabFood.",
+      "what_it_does": "This guide shows you how to enable the Food Delivery Integration add-on, connect your specific food delivery stores (FoodPanda, ShopeeFood, GrabFood), and go live. This integration helps you manage online orders directly through your StoreHub system, saving you time and reducing errors.",
+      "learn_more_url": "https://care.storehub.com/en/articles/6321017-how-to-get-started-with-food-delivery-integrations-foodpanda-shopeefood-grabfood"
+    },
+    {
+      "feature": "How to Get Started with Promotions",
+      "category": "Getting Started",
+      "who_its_for": "StoreHub merchants who want to see every promotion type in one place before they build a POS or online campaign.",
+      "what_it_does": "This article helps you choose where your promotion should run and which discount type fits your goal. Promotions in BackOffice are powerful, but POS and online orders follow different rules.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726839-how-to-get-started-with-promotions"
+    },
+    {
+      "feature": "StoreHub e-Invoice: Your Quick Start Guide to Compliance",
+      "category": "Getting Started",
+      "who_its_for": "StoreHub merchants in Malaysia who need to understand and comply with the LHDN e-Invoice requirements.",
+      "what_it_does": "This guide provides a quick overview of e-invoicing in Malaysia and how StoreHub helps you comply. You'll learn what an e-invoice is, why it's mandatory, and the key steps involved in setting up and managing e-invoices for your business.",
+      "learn_more_url": "https://care.storehub.com/en/articles/9614598-storehub-e-invoice-your-quick-start-guide-to-compliance"
+    },
+    {
+      "feature": "[PH] How to Use Beep Cashback with BIR Special Discounts",
+      "category": "Online Store & Beep (QR Order, Webstore)",
+      "who_its_for": "StoreHub merchants in the Philippines with BIR (Bureau of Internal Revenue) enabled accounts who use Beep Cashback alongside special discounts for senior citizens, persons with disabilities (PWDs), national athletes/coaches, and Medal of Valor holders.",
+      "what_it_does": "In the Philippines, BIR rules do not allow double discounts when special discounts are applied. This means your customers must choose between a special discount (e.g.",
+      "learn_more_url": "https://care.storehub.com/en/articles/7002672-ph-how-to-use-beep-cashback-with-bir-special-discounts"
+    },
+    {
+      "feature": "How to Connect Webstore to Facebook and Marketing Tools",
+      "category": "Online Store & Beep (QR Order, Webstore)",
+      "who_its_for": "StoreHub merchants who use Meta for acquisition and want domain verification, catalogue sync, Pixel tracking, and Facebook Chat aligned with their Webstore.",
+      "what_it_does": "This guide walks through Facebook Business Manager domain verification using the meta tag in BackOffice, preparing a Facebook catalogue and Shop that points buyers to your Webstore, adding the Facebook Pixel ID in BackOffice tracking, and turning on Facebook Chat with URL whitelisting. Apple's privacy settings (iOS 14 and newer) may reduce how many conversions Facebook can track for iPhone users.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5727027-how-to-connect-webstore-to-facebook-and-marketing-tools"
+    },
+    {
+      "feature": "How to Go Online and Offline for QR Orders",
+      "category": "Online Store & Beep (QR Order, Webstore)",
+      "who_its_for": "F&B merchants who need to switch QR Order and Pay on or off (e.g., closing for the day, busy period, kitchen issue), make sure new orders trigger a clear notification on the POS or Manager App, and handle the most common QR order issues your customers may report.",
+      "what_it_does": "Going 'online' means your QR menu accepts orders. Going 'offline' stops new orders without losing any setup.",
+      "learn_more_url": "https://care.storehub.com/en/articles/9691021-how-to-go-online-and-offline-for-qr-orders"
+    },
+    {
+      "feature": "How to Manage and Fulfill Webstore Orders",
+      "category": "Online Store & Beep (QR Order, Webstore)",
+      "who_its_for": "Operations teams and merchants who take paid Webstore orders and need a clear path from notification through packing, delivery or pickup, and completion in BackOffice.",
+      "what_it_does": "This hub explains how to enable store-level online selling and fulfilment methods, how email notifications reach the right inbox, how to work the Online Order Management list for Webstore, how order statuses differ for delivery and self pickup, and how Order Management spans Webstore with your other online channels.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5727033-how-to-manage-and-fulfill-webstore-orders"
+    },
+    {
+      "feature": "How to Manage Beep Delivery Logistics, Self-Delivery, and StoreHub Riders",
+      "category": "Online Store & Beep (QR Order, Webstore)",
+      "who_its_for": "StoreHub merchants who run Beep Delivery and need to set who delivers, how far you deliver, fees, and what customers see when riders are on the way.",
+      "what_it_does": "Use this article when you choose StoreHub rider delivery or your own riders, draw your delivery area, set fees, switch an order to your team before a rider is booked, and explain tracking in the Beep app. Malaysia and the Philippines work the same way in BackOffice with different areas and partner names.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726685-how-to-manage-beep-delivery-logistics-self-delivery-and-storehub-riders"
+    },
+    {
+      "feature": "How to Manage Beep Delivery Orders and Availability",
+      "category": "Online Store & Beep (QR Order, Webstore)",
+      "who_its_for": "Shift leads and operators who control when Beep accepts orders, how the team gets alerted, how pre-orders behave, and what to do first when availability or notifications look wrong.",
+      "what_it_does": "This guide brings together day to day controls for Beep Delivery: turning the channel on or off, notification paths, pause mode, opening hours, vacation and breaks, pre-order behaviour, per-slot limits, marking items out of stock on the menu, and quick fixes when orders or printing fail. Work in BackOffice on a computer for settings; use POS or StoreHub Manager on devices for pause and stock.",
+      "learn_more_url": "https://care.storehub.com/en/articles/6250569-how-to-manage-beep-delivery-orders-and-availability"
+    },
+    {
+      "feature": "How to Manage Beep Menu, Promotions, and Pricing",
+      "category": "Online Store & Beep (QR Order, Webstore)",
+      "who_its_for": "Merchants who merchandise the Beep menu: collection layout and sort order, surfacing promotions and codes, online prices and discounts, optional takeaway charges on pickup, and gift vouchers.",
+      "what_it_does": "This guide explains how customers see your menu and prices on Beep Delivery, Beep Pick Up, and Beep QR (your collections feed both delivery and QR menus). You will set Customize Menu Sequence sorting inside collections, choose Feature Promotions, configure promo codes and channels, use online discounted prices, optionally add a takeaway charge that flows through to online checkout for pickup-style",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726753-how-to-manage-beep-menu-promotions-and-pricing"
+    },
+    {
+      "feature": "How to Manage Incoming QR Orders on POS",
+      "category": "Online Store & Beep (QR Order, Webstore)",
+      "who_its_for": "Cashiers and store managers who handle live QR Order and Pay orders on the StoreHub POS - adding items to a Pay Later table, cancelling an order, adding kitchen notes, and printing an order summary on the receipt printer.",
+      "what_it_does": "Day to day tasks on the POS: 'Add items' to a Pay Later open order (e.g., extra drinks the customer wants after they have already ordered). 'Cancel a QR order' directly on the POS without contacting StoreHub Support.",
+      "learn_more_url": "https://care.storehub.com/en/articles/6379145-how-to-manage-incoming-qr-orders-on-pos"
+    },
+    {
+      "feature": "How to Set Up and Configure Beep Delivery",
+      "category": "Online Store & Beep (QR Order, Webstore)",
+      "who_its_for": "Merchants turning on Beep Delivery for the first time. Also managers who need to change store setup, bank details for payouts, or go-live checks.",
+      "what_it_does": "This article is the first-time setup path for Beep Delivery in BackOffice. It goes from store profile to turning the channel on: logistics basics, menu layout, payouts, and checks before you take live orders.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726695-how-to-set-up-and-configure-beep-delivery"
+    },
+    {
+      "feature": "How to Set Up and Configure QR Order and Pay",
+      "category": "Online Store & Beep (QR Order, Webstore)",
+      "who_its_for": "F&B merchants setting up QR Order and Pay for the first time, or merchants who need to change how customers pay (Pay Now, Pay Later, or Pay at Counter), update store details, or add new payment options.",
+      "what_it_does": "QR Order and Pay lets your customers order and pay from their phones by scanning a QR code at the table or counter. This article walks you through the complete setup in BackOffice (store settings, kitchen stations, products, bank account, enabling QR Order and Pay, choosing payment modes (Pay Now, Pay Later, Pay at Counter), and configuring default payment options).",
+      "learn_more_url": "https://care.storehub.com/en/articles/9680177-how-to-set-up-and-configure-qr-order-and-pay"
+    },
+    {
+      "feature": "How to Set Up Webstore Pricing, Tax, and Promotions",
+      "category": "Online Store & Beep (QR Order, Webstore)",
+      "who_its_for": "StoreHub merchants who need consistent tax display on receipts and Webstore, Malaysia SST steps when they apply, and promotions that work online.",
+      "what_it_does": "This hub covers three layers: how account-level display price works with product prices, Malaysia Sales and Service Tax (SST) setup when your business is in scope, then promo codes and time windows that shape what customers pay and when items appear.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726809-how-to-set-up-webstore-pricing-tax-and-promotions"
+    },
+    {
+      "feature": "How to Set Up Your Webstore Catalog and Storefront",
+      "category": "Online Store & Beep (QR Order, Webstore)",
+      "who_its_for": "StoreHub merchants who want sellable product data, strong product photos, and a clear Webstore layout before they tune pricing rules or run campaigns.",
+      "what_it_does": "This hub brings together three workflows: preparing photos, turning BackOffice products into Webstore listings through the Online Info tab, and shaping the storefront through Webstore Appearance (collections, logo, banners, and theme).",
+      "learn_more_url": "https://care.storehub.com/en/articles/5727051-how-to-set-up-your-webstore-catalog-and-storefront"
+    },
+    {
+      "feature": "How to Set Up Your Webstore in BackOffice",
+      "category": "Online Store & Beep (QR Order, Webstore)",
+      "who_its_for": "StoreHub merchants turning on Webstore for the first time and working through the Webstore Set Up tabs in BackOffice.",
+      "what_it_does": "This guide follows the same order as BackOffice: Store Settings, Delivery, Contact Detail, Web Pages, Domains, and Tracking. It also covers publishing your storefront from Account Settings when you are ready to go live.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5727038-how-to-set-up-your-webstore-in-backoffice"
+    },
+    {
+      "feature": "How to Use Beep Delivery (Order Flow Overview)",
+      "category": "Online Store & Beep (QR Order, Webstore)",
+      "who_its_for": "Merchants who need the full Beep Delivery picture from the customer's first tap through payment, rider or pickup, printed tickets, and when an order ends or is cancelled.",
+      "what_it_does": "This article explains Beep Delivery from start to finish. It tells you what customers do on the Beep app or website, how orders show on your POS and in BackOffice, how statuses change for StoreHub riders, for your own delivery team, and for customer pickup, auto-cancel and customer cancel, and how receipts and kitchen tickets fit in.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726727-how-to-use-beep-delivery-order-flow-overview"
+    },
+    {
+      "feature": "How to Use QR Order and Pay (Order Flow Overview)",
+      "category": "Online Store & Beep (QR Order, Webstore)",
+      "who_its_for": "F&B merchants who want to understand how QR Order and Pay works end-to-end, from the customer scanning a QR code to the order appearing on the POS and BackOffice.",
+      "what_it_does": "Read the Introduction section next for what QR Order and Pay is, the difference between static and dynamic codes, and how guest checkout plus Pay Now, Pay Later, and Pay at Counter fit together. Then follow 'How the customer journey looks' for dine in and takeaway, and use 'How you manage orders on POS' as a bridge to day to day cashier tasks.",
+      "learn_more_url": "https://care.storehub.com/en/articles/9680165-how-to-use-qr-order-and-pay-order-flow-overview"
+    },
+    {
+      "feature": "How to Use Your Webstore (Order Flow Overview)",
+      "category": "Online Store & Beep (QR Order, Webstore)",
+      "who_its_for": "StoreHub merchants who want a clear, step-by-step picture of what customers do on Webstore and what your team does in BackOffice after an order is placed.",
+      "what_it_does": "This article is the first stop for the Webstore collection. It follows the same sequence as the legacy customer purchase guide: from visiting the storefront through login, delivery or pickup details, payment, and confirmation.",
+      "learn_more_url": "https://care.storehub.com/en/articles/6250590-how-to-use-your-webstore-order-flow-overview"
+    },
+    {
+      "feature": "How to View Beep Delivery Reports and Inventory",
+      "category": "Online Store & Beep (QR Order, Webstore)",
+      "who_its_for": "Owners, finance staff, and shift leads who check Beep Delivery sales in BackOffice, compare rows before and after payout, and need inventory tracking behaviour explained for Beep and your menu.",
+      "what_it_does": "This article shows where to open Beep transaction history in BackOffice, how rows look before and after payout settles, and how to turn on simple stock tracking for products sold on Beep (and QR Order and Pay when it shares the same catalog). It also explains what guests see on beepit.com and the Beep app when stock moves from healthy to low to sold out, including failed payments and sync timeouts",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726715-how-to-view-beep-delivery-reports-and-inventory"
+    },
+    {
+      "feature": "StoreHub Manager App: Manage Beep Delivery Orders",
+      "category": "Online Store & Beep (QR Order, Webstore)",
+      "who_its_for": "",
+      "what_it_does": "Order ID Order Type Tag (Delivery/Pickup) Receipt ID Shipping Time & Shipping Date Total Items Ordered Order Summary Consumer's Name Consumer's Mobile Number - merchant can tap on the phone icon to call the consumer for order related matters Delivery Address Note for Rider - it will be displayed only if there is a note for driver Order Details Name & quantity of ordered items Note for Merchant - i",
+      "learn_more_url": "https://care.storehub.com/sv/articles/5727101-storehub-manager-app-manage-beep-delivery-orders"
+    },
+    {
+      "feature": "How Food Delivery Integration Works with BIR Compliance",
+      "category": "Food Delivery Integrations",
+      "who_its_for": "StoreHub merchants in the Philippines who use food delivery platforms and need to understand how these integrated orders are handled for BIR compliance on their StoreHub POS and BackOffice.",
+      "what_it_does": "This guide explains how your integrated food delivery orders (from platforms like Foodpanda, GrabFood, etc.) are processed and recorded within your StoreHub system to ensure compliance with Bureau of Internal Revenue (BIR) regulations. You'll learn how these orders appear on your Point-of-Sale (POS) system, how they are reflected on printed receipts, and where to view their detailed transactions i",
+      "learn_more_url": "https://care.storehub.com/en/articles/13399571-how-food-delivery-integration-works-with-bir-compliance"
+    },
+    {
+      "feature": "How to Manage Food Delivery Orders",
+      "category": "Food Delivery Integrations",
+      "who_its_for": "StoreHub cashiers and store managers who handle daily operations for food delivery orders, including marking items out of stock and processing incoming orders from FoodPanda, ShopeeFood, and GrabFood.",
+      "what_it_does": "This article covers the essentials of managing food delivery integrations directly through your StoreHub POS. You will learn how to efficiently process incoming orders from FoodPanda, ShopeeFood, and GrabFood, ensuring smooth operations even during peak hours.",
+      "learn_more_url": "https://care.storehub.com/en/articles/6381713-how-to-manage-food-delivery-orders"
+    },
+    {
+      "feature": "How to Manage Your Food Delivery Menus and Products",
+      "category": "Food Delivery Integrations",
+      "who_its_for": "StoreHub merchants who have enabled food delivery integration and need to set up, update, or remove menu items and collections for their online stores on FoodPanda, ShopeeFood, or GrabFood.",
+      "what_it_does": "This guide shows you how to create and manage menu 'Collections', add and update 'Products', set specific prices, and configure 'Modifiers' for your food delivery platforms. Keeping your online menu accurate and up-to-date is key to a smooth food delivery operation.",
+      "learn_more_url": "https://care.storehub.com/en/articles/6321045-how-to-manage-your-food-delivery-menus-and-products"
+    },
+    {
+      "feature": "How to Set Up and Use Marketplace Integration",
+      "category": "Food Delivery Integrations",
+      "who_its_for": "StoreHub merchants in Malaysia or Thailand who want to connect their BackOffice and POS to online marketplaces (e.g. Shopee, Lazada, TikTok Shop) so orders and stock stay in sync.",
+      "what_it_does": "This article explains how to sign up for Marketplace Integration, add products in BackOffice so they sync with Sellercraft, where to find online orders and reports, and how to finish and publish your products in Sellercraft so they appear on your marketplace stores. If you also use product variants, inventory tracking, or other integrations (e.g.",
+      "learn_more_url": "https://care.storehub.com/en/articles/9342660-how-to-set-up-and-use-marketplace-integration"
+    },
+    {
+      "feature": "[MY] How to Set Up DuitNow Maybank QR Pay Biz",
+      "category": "Payments & StoreHub Pay",
+      "who_its_for": "StoreHub merchants in Malaysia who want to accept DuitNow QR payments through Maybank QRPayBiz on their POS system.",
+      "what_it_does": "This guide shows you how to register for Maybank QRPayBiz, set up this payment option in your StoreHub BackOffice, and process DuitNow QR payments on your POS device. It also includes steps for manually approving QR payments if there's an issue.",
+      "learn_more_url": "https://care.storehub.com/en/articles/7232595-my-how-to-set-up-duitnow-maybank-qr-pay-biz"
+    },
+    {
+      "feature": "[PH] How to Set Up and Manage QR Ph Payments",
+      "category": "Payments & StoreHub Pay",
+      "who_its_for": "StoreHub merchants in the Philippines who want to accept QR Ph payments on their POS, and backoffice admins who manage payment settings.",
+      "what_it_does": "This article covers everything you need to accept QR Ph payments with StoreHub, from registering for QR Ph and setting it up in BackOffice, to processing payments on your POS, handling refunds and cancellations, tracking manually approved transactions, and editing or removing QR Ph settings. QR Ph is the Philippines' national QR code standard, enabling fast, secure, and contactless payments across",
+      "learn_more_url": "https://care.storehub.com/en/articles/10717171-ph-how-to-set-up-and-manage-qr-ph-payments"
+    },
+    {
+      "feature": "[TH] How to Set Up K-Bank QR Payment",
+      "category": "Payments & StoreHub Pay",
+      "who_its_for": "StoreHub merchants in Thailand who want to accept K-Bank QR payments on their POS system.",
+      "what_it_does": "This guide explains how to register for K-Bank QR Payment, set up this payment option in your StoreHub BackOffice, and process K-Bank QR payments on your POS device. It also includes steps for manually approving QR payments if there's an issue.",
+      "learn_more_url": "https://care.storehub.com/en/articles/7193370-th-how-to-set-up-k-bank-qr-payment"
+    },
+    {
+      "feature": "How StoreHub Pay Work",
+      "category": "Payments & StoreHub Pay",
+      "who_its_for": "StoreHub merchants who are using or evaluating StoreHub Pay — the in-house card payment service paired with the StoreHub Pay terminal.",
+      "what_it_does": "StoreHub Pay lets you accept card payments through a dedicated payment terminal that is connected to your StoreHub POS. This article explains what StoreHub Pay is, what the StoreHub Pay terminal does, how a payment moves from your customer's card to your bank account, and where to manage everything.",
+      "learn_more_url": "https://care.storehub.com/en/articles/14996099-how-storehub-pay-work"
+    },
+    {
+      "feature": "How to Make a Payment with the StoreHub Pay Terminal",
+      "category": "Payments & StoreHub Pay",
+      "who_its_for": "StoreHub merchants and cashiers who use the terminal to take card payments at the counter.",
+      "what_it_does": "This article shows you how to take a card payment with the terminal, how to cancel a payment that is still in progress, how to void a completed payment in the same shift, and what to do if the POS shows a timeout but you are not sure whether the customer was charged. If your terminal is not yet set up, see ' How to Set Up the StoreHub Pay Terminal and Docking Station ' first.",
+      "learn_more_url": "https://care.storehub.com/en/articles/14996100-how-to-make-a-payment-with-the-storehub-pay-terminal"
+    },
+    {
+      "feature": "How to Manage Your Payment Options",
+      "category": "Payments & StoreHub Pay",
+      "who_its_for": "StoreHub merchants who need to set up, update, or remove payment methods (like credit cards, e-wallets, or custom options) in their BackOffice for use on the POS app.",
+      "what_it_does": "This guide will show you how to add new payment options, edit existing ones, and delete or disable payment options in your StoreHub BackOffice. You'll also learn how to use these additional payment methods when checking out on your POS Register.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726891-how-to-manage-your-payment-options"
+    },
+    {
+      "feature": "How to Set Up Kiosk Menu, Branding, and Payments",
+      "category": "Payments & StoreHub Pay",
+      "who_its_for": "StoreHub merchants who have activated their Kiosk device and need to configure the menu, branding, and payment methods so customers can start ordering.",
+      "what_it_does": "Your Kiosk uses QR Order and Pay settings for branding and menu organization. Even if you don't offer QR Order and Pay to customers, you must configure these settings for your Kiosk to function properly.",
+      "learn_more_url": "https://care.storehub.com/en/articles/14408478-how-to-set-up-kiosk-menu-branding-and-payments"
+    },
+    {
+      "feature": "How to Set Up the StoreHub Pay Terminal and Docking Station",
+      "category": "Payments & StoreHub Pay",
+      "who_its_for": "StoreHub merchants who have just received their StoreHub Pay terminal and need to get it ready to take card payments.",
+      "what_it_does": "Your terminal arrives pre-configured by StoreHub — you do not need to set up any payment account on the device itself. This article walks you through what to do on delivery day.",
+      "learn_more_url": "https://care.storehub.com/en/articles/14996088-how-to-set-up-the-storehub-pay-terminal-and-docking-station"
+    },
+    {
+      "feature": "How to Share One StoreHub Pay Terminal Across Multiple POS Registers",
+      "category": "Payments & StoreHub Pay",
+      "who_its_for": "StoreHub merchants who have more than one POS register at the counter but only one (or a smaller number of) terminal — for example, a counter with two cashier stations sharing a single payment terminal.",
+      "what_it_does": "A single terminal can be shared by multiple POS registers in the same store. You set this up once in BackOffice and then your cashiers follow a simple workflow to coordinate when they use the terminal.",
+      "learn_more_url": "https://care.storehub.com/en/articles/14996092-how-to-share-one-storehub-pay-terminal-across-multiple-pos-registers"
+    },
+    {
+      "feature": "How to Use the StoreHub Pay Merchant Portal",
+      "category": "Payments & StoreHub Pay",
+      "who_its_for": "StoreHub merchants who want to review their card transactions, track payouts to their bank account, and download reports for accounting using the StoreHub Pay Merchant Portal.",
+      "what_it_does": "The Merchant Portal at merchant.storehubpay.com is your self-service dashboard for StoreHub Pay. Use it to review every card transaction, track when funds land in your bank account, see fee breakdowns, and download CSV reports for your accounting.",
+      "learn_more_url": "https://care.storehub.com/en/articles/14996095-how-to-use-the-storehub-pay-merchant-portal"
+    },
+    {
+      "feature": "[MY] StoreHub Engage: Campaign Types",
+      "category": "Promotions & Loyalty",
+      "who_its_for": "StoreHub merchants in Malaysia, Thailand, and the Philippines using 'Engage' to send automated SMS marketing to their customers.",
+      "what_it_does": "If you noticed that your SMS campaigns are not reaching every customer in your list, it is usually because of eligibility rules. StoreHub 'Engage' uses smart triggers to send the right message at the right time.",
+      "learn_more_url": "https://care.storehub.com/en/articles/6544485-my-storehub-engage-campaign-types"
+    },
+    {
+      "feature": "How to Apply BIR Special Discounts on Your POS",
+      "category": "Promotions & Loyalty",
+      "who_its_for": "StoreHub cashiers and managers in the Philippines who need to apply BIR-mandated special discounts (like Senior Citizen, PWD, Solo Parent, etc.) to customer transactions on the StoreHub POS app.",
+      "what_it_does": "This guide provides a step-by-step walkthrough on how to apply various BIR-compliant special discounts directly on your StoreHub Point-of-Sale (POS) app. You'll learn how to select the correct discount category, enter required customer details, and understand the difference between 'Standard' and 'MEMC' (Most Expensive Meal Combo) discounts for Senior Citizens and Persons With Disability (SC/PWD).",
+      "learn_more_url": "https://care.storehub.com/en/articles/13398892-how-to-apply-bir-special-discounts-on-your-pos"
+    },
+    {
+      "feature": "How to Apply Discounts and Takeaway on POS",
+      "category": "Promotions & Loyalty",
+      "who_its_for": "StoreHub merchants who need to apply manual discounts to items or full bills, or set up and use takeaway orders on POS.",
+      "what_it_does": "This article covers how to apply itemised and full-bill discounts manually on your POS register, and how to enable and use the takeaway feature for F&B businesses. You will also learn how additional takeaway charges work with tax, service charge, and discounts.",
+      "learn_more_url": "https://care.storehub.com/en/articles/6363553-how-to-apply-discounts-and-takeaway-on-pos"
+    },
+    {
+      "feature": "How to Configure MEMC Base Value for Senior/PWD Discounts",
+      "category": "Promotions & Loyalty",
+      "who_its_for": "StoreHub F&B merchants in the Philippines. You need this guide if you offer the \"Most Expensive Meal Combo\" (MEMC) discount to Senior Citizens (SC) and Persons With Disability (PWD).",
+      "what_it_does": "For F&B businesses, BIR regulations often require calculating SC/PWD discounts based on the 'Most Expensive Meal Combo' rather than the whole bill. This guide shows you how to set the base price of your expensive combo in the BackOffice so the POS can calculate the discount correctly.",
+      "learn_more_url": "https://care.storehub.com/en/articles/13398774-how-to-configure-memc-base-value-for-senior-pwd-discounts"
+    },
+    {
+      "feature": "How to Import Your Existing Loyalty Data",
+      "category": "Promotions & Loyalty",
+      "who_its_for": "StoreHub merchants an eligible plan who are switching to StoreHub Membership and want to bring over their existing customer points, cashback balances, and loyalty data from a previous system.",
+      "what_it_does": "This article explains how to import your existing customer loyalty data into StoreHub Membership using the Migrate Member Info tool in BackOffice. It covers downloading the template, preparing your data, uploading the file, understanding import results, and fixing errors.",
+      "learn_more_url": "https://care.storehub.com/en/articles/11512695-how-to-import-your-existing-loyalty-data"
+    },
+    {
+      "feature": "How to Manage Membership Customers",
+      "category": "Promotions & Loyalty",
+      "who_its_for": "StoreHub merchants an eligible plan who want to enroll customers into their Membership program, review customer points and details, edit membership information, and understand how customers access their own membership.",
+      "what_it_does": "This article covers everything you need to manage your membership customers day to day. It explains the different ways customers can enroll in your Membership program, how customers claim and redeem cashback (both in-store and on the Online Store), how to review and edit customer points and details in BackOffice and on the POS Register, and how customers can view their own membership status throug",
+      "learn_more_url": "https://care.storehub.com/en/articles/10000396-how-to-manage-membership-customers"
+    },
+    {
+      "feature": "How to Monitor Membership Performance and Insights",
+      "category": "Promotions & Loyalty",
+      "who_its_for": "StoreHub merchants an eligible plan who want to track how their Membership program is performing, understand key metrics, and use insights to improve their loyalty and marketing strategies.",
+      "what_it_does": "This article explains how to access and read the Membership Insights dashboard in BackOffice. It covers the overview metrics (total members, active members, transaction percentages, lifetime value), top spenders, points and rewards redemption rates, and the detailed performance charts (new members, redeemed rewards, registration sources).",
+      "learn_more_url": "https://care.storehub.com/en/articles/10304471-how-to-monitor-membership-performance-and-insights"
+    },
+    {
+      "feature": "How to Set Up and Launch Your Membership Program",
+      "category": "Promotions & Loyalty",
+      "who_its_for": "StoreHub merchants an eligible plan who want to create a loyalty membership program, generate sign-up links, go live, and understand how customers interact with the program.",
+      "what_it_does": "This article walks you through the full process of setting up and launching your Membership program in BackOffice. It covers enabling membership, creating sign-up links and QR codes, going live, pausing or resuming your program, and understanding how customers join and navigate the membership experience.",
+      "learn_more_url": "https://care.storehub.com/en/articles/10071190-how-to-set-up-and-launch-your-membership-program"
+    },
+    {
+      "feature": "How to Set Up Cashback and Store Credits",
+      "category": "Promotions & Loyalty",
+      "who_its_for": "StoreHub merchants who want to set up a loyalty reward system for their customers using Cashback or Store Credits.",
+      "what_it_does": "StoreHub offers two ways to reward your customers: Cashback and Store Credits. Both let customers earn rewards on purchases and redeem them later, but they work differently and are designed for different business types.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726874-how-to-set-up-cashback-and-store-credits"
+    },
+    {
+      "feature": "How to Set Up Manager Approval for Special Discounts (BIR)",
+      "category": "Promotions & Loyalty",
+      "who_its_for": "StoreHub merchants in the Philippines who want to restrict staff from applying special discounts (like Senior Citizen or PWD) without manager authorization.",
+      "what_it_does": "By default, cashiers may be able to apply special discounts freely. This guide explains how to enable 'Cashier Access Control'.",
+      "learn_more_url": "https://care.storehub.com/en/articles/13398804-how-to-set-up-manager-approval-for-special-discounts-bir"
+    },
+    {
+      "feature": "How to Set Up Membership Tiers and Rewards",
+      "category": "Promotions & Loyalty",
+      "who_its_for": "StoreHub merchants an eligible plan who want to configure membership tiers, set point and cashback rules, add tier benefits and promotions, and create rewards for new members, birthdays, and the points shop.",
+      "what_it_does": "This article covers everything you need to set up your membership tiers and rewards in BackOffice. You will learn how to enable and disable Beep Cashback, configure the four membership tiers (points earned, cashback rates, benefits, promotions, price books, and upgrade rewards), and how to create the four types of customer rewards (New Member, Birthday, Points Shop, and Tier Upgrade).",
+      "learn_more_url": "https://care.storehub.com/en/articles/11091849-how-to-set-up-membership-tiers-and-rewards"
+    },
+    {
+      "feature": "How to Set Up Online Promotions",
+      "category": "Promotions & Loyalty",
+      "who_its_for": "StoreHub merchants who run promotions on Webstore, Beep Delivery, or QR Order and Pay.",
+      "what_it_does": "This article covers Take Percentage Off, Take Amount Off, and Free Shipping for online channels. It explains promo codes, first-time customer eligibility, membership tier eligibility, usage limits, required product purchase, how shoppers enter codes at checkout, and the Beep store eligibility banner.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726788-how-to-set-up-online-promotions"
+    },
+    {
+      "feature": "How to Set Up POS Promotions",
+      "category": "Promotions & Loyalty",
+      "who_its_for": "StoreHub merchants who run promotions on the offline POS register.",
+      "what_it_does": "This article shows how to create promotions that apply on POS only or include POS as the channel. It covers Take Percentage Off, Take Amount Off, Buy X Get Y For Free, Combo Set or Package or Bundle, and Override Existing Price.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726831-how-to-set-up-pos-promotions"
+    },
+    {
+      "feature": "How to Arrange Your Product Layouts on the StoreHub POS App",
+      "category": "Products & Inventory",
+      "who_its_for": "StoreHub merchants who want to customize how products appear on their POS app screen for faster and easier sales.",
+      "what_it_does": "This guide will show you how to arrange your products and add new items to your sales screen layout directly on your StoreHub POS app. A well-organized layout helps your cashiers find products quickly, speeding up transactions and improving efficiency.",
+      "learn_more_url": "https://care.storehub.com/en/articles/6379885-how-to-arrange-your-product-layouts-on-the-storehub-pos-app"
+    },
+    {
+      "feature": "How to Hide Product Cost Information in BackOffice",
+      "category": "Products & Inventory",
+      "who_its_for": "Store owners and admins who want to restrict employee access to product costs and supplier pricing information across BackOffice.",
+      "what_it_does": "BackOffice now lets you control which employees can see product cost information. When you disable the 'Show Product Cost' permission for an employee, all cost-related columns, fields, and values are automatically hidden across multiple pages, including Manage Products, Purchase Orders, Stock Returns, Stock Transfers, Stock Takes, Stock Value reports, and more.",
+      "learn_more_url": "https://care.storehub.com/en/articles/14032701-how-to-hide-product-cost-information-in-backoffice"
+    },
+    {
+      "feature": "How to Manage Product Suppliers",
+      "category": "Products & Inventory",
+      "who_its_for": "StoreHub merchants who want to add suppliers to their BackOffice, assign suppliers to products, and lock supplier prices for purchase orders.",
+      "what_it_does": "This article covers how to manage your product suppliers in BackOffice. You can add supplier details, assign a supplier to each product, and enable the fixed supplier price feature to prevent other users from changing the supplier price when creating purchase orders.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726803-how-to-manage-product-suppliers"
+    },
+    {
+      "feature": "How to Manage Products and Orders on POS",
+      "category": "Products & Inventory",
+      "who_its_for": "StoreHub merchants who need to add products directly from POS, manage open orders, create pre-orders, add notes to transactions, or check stock levels.",
+      "what_it_does": "This article covers how to work with products and orders on your POS register. You will learn how to add new products from the register, save and resume open orders, create and collect pre-orders, add notes to items, and check stock levels without going to BackOffice.",
+      "learn_more_url": "https://care.storehub.com/en/articles/6363926-how-to-manage-products-and-orders-on-pos"
+    },
+    {
+      "feature": "How to Manage Products in Bulk and Export to CSV",
+      "category": "Products & Inventory",
+      "who_its_for": "StoreHub merchants who need to edit multiple products at once, export their product list, or upload product descriptions and online prices using a CSV file.",
+      "what_it_does": "This article covers three ways to manage your products at scale in BackOffice. Bulk editing lets you apply changes to many products in one go, such as setting categories, adding tags, or making products available online.",
+      "learn_more_url": "https://care.storehub.com/en/articles/6153934-how-to-manage-products-in-bulk-and-export-to-csv"
+    },
+    {
+      "feature": "How to Manage Purchase Orders",
+      "category": "Products & Inventory",
+      "who_its_for": "StoreHub merchants who order stock from suppliers and want to create purchase orders, receive stock, edit or cancel orders, and email or print POs from BackOffice.",
+      "what_it_does": "This article covers the full lifecycle of a purchase order: creating a PO (from Supply Needs or the Purchase Orders page), filling it out and adding items (including by CSV), receiving stock when it arrives, and editing, cancelling, emailing, or printing a PO. Receiving a completed purchase order is how you add stock to your inventory in BackOffice.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726834-how-to-manage-purchase-orders"
+    },
+    {
+      "feature": "How to Manage Stock Returns to Suppliers",
+      "category": "Products & Inventory",
+      "who_its_for": "StoreHub merchants who need to send faulty or incorrect stock back to suppliers and want to record the return in BackOffice, so inventory is updated and audit trails stay accurate.",
+      "what_it_does": "This article explains how to create a stock return, add items (including by CSV or for serialized products), save or send the return to the supplier, and mark it as shipped, so inventory is deducted. It also covers how to allow or block returns when stock is zero or negative.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726843-how-to-manage-stock-returns-to-suppliers"
+    },
+    {
+      "feature": "How to Manage Your Products",
+      "category": "Products & Inventory",
+      "who_its_for": "StoreHub merchants who need to add, update, or remove products from their inventory, either one by one or in bulk using a CSV file. This guide is for F&B, retail, and service businesses.",
+      "what_it_does": "This comprehensive guide will show you how to manage your products in the StoreHub BackOffice. You'll learn how to add individual products, import many products at once using a CSV file, update existing products (both manually and in bulk), and delete products.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726791-how-to-manage-your-products"
+    },
+    {
+      "feature": "How to Perform a Stock Take",
+      "category": "Products & Inventory",
+      "who_its_for": "StoreHub merchants who want to count their physical stock, compare it to the system, and update inventory levels in BackOffice, so records match what is on the shelf.",
+      "what_it_does": "This article explains how to run a stock take in BackOffice: start a stock take, count your items (by search or barcode scan), confirm counts, and save or mark the stock take as completed. When you complete a stock take, inventory levels are updated to match your counts.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726854-how-to-perform-a-stock-take"
+    },
+    {
+      "feature": "How to Set Up and Track Product Inventory",
+      "category": "Products & Inventory",
+      "who_its_for": "StoreHub merchants who want to track stock levels for their products and get alerts when stock is low so they can restock on time.",
+      "what_it_does": "This article explains how to turn on inventory tracking for your products (Simple Inventory), set warning and ideal stock levels, and turn on email alerts for low stock (Supply Needs). Once set up, you can add or update stock using purchase orders or stock take; those steps are in separate guides linked below.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726821-how-to-set-up-and-track-product-inventory"
+    },
+    {
+      "feature": "How to Set Up and Use Barcode Scanners",
+      "category": "Products & Inventory",
+      "who_its_for": "StoreHub merchants (retail or F&B) who need to set up, configure, or troubleshoot a barcode scanner on their POS register.",
+      "what_it_does": "This article covers how to set up and configure all StoreHub-supported barcode scanners: Sunmi Scanner, Socket Mobile S700, and VITA Scanner. You will learn how to connect the scanner, change scanning modes, reset to factory settings, and troubleshoot common issues.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5727010-how-to-set-up-and-use-barcode-scanners"
+    },
+    {
+      "feature": "How to Set Up and Use Composite Inventory",
+      "category": "Products & Inventory",
+      "who_its_for": "StoreHub merchants who want to track ingredients, components, or individual items that make up a finished product, so stock is automatically deducted when the product is sold.",
+      "what_it_does": "This article explains how to use composite inventory to track the ingredients or components inside your products. When a customer buys a composite product (like a cup of coffee), the system automatically deducts the right amount of each ingredient (coffee beans, milk) from your stock.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726824-how-to-set-up-and-use-composite-inventory"
+    },
+    {
+      "feature": "How to Set Up Barcodes and Serial Numbers",
+      "category": "Products & Inventory",
+      "who_its_for": "StoreHub merchants who want to identify products at checkout with barcodes, or track individual units (e.g., electronics, jewellery) using serial numbers.",
+      "what_it_does": "This article covers two per-unit identification features in BackOffice. Barcodes let you scan products at the register instead of searching by name.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726806-how-to-set-up-barcodes-and-serial-numbers"
+    },
+    {
+      "feature": "How to Set Up BIR Tax Codes and Product Eligibility",
+      "category": "Products & Inventory",
+      "who_its_for": "StoreHub merchants in the Philippines who need to configure their products and tax settings to comply with BIR regulations, including zero-rated and tax-exempt items.",
+      "what_it_does": "This guide explains how to set up different tax codes in your StoreHub BackOffice, such as 'Zero Rated' and 'Tax Exempted', as required by the Bureau of Internal Revenue (BIR). You'll learn how to apply these tax codes to your products and how to mark specific retail products as eligible for special discounts like Senior Citizen (SC), Persons With Disability (PWD), or Solo Parent discounts.",
+      "learn_more_url": "https://care.storehub.com/en/articles/13398596-how-to-set-up-bir-tax-codes-and-product-eligibility"
+    },
+    {
+      "feature": "How to Set Up Product Modifiers & Variants",
+      "category": "Products & Inventory",
+      "who_its_for": "StoreHub merchants who sell products with customisable options (like meal add-ons) or different versions (like sizes and colours), and need to choose between modifiers and variants.",
+      "what_it_does": "This article covers two different ways to handle product options in StoreHub, and how to choose between them. Modifiers let customers customise a single product at ordering time (e.g., 'Hot' or 'Iced' for a coffee, 'Add Extra Cheese' on a burger).",
+      "learn_more_url": "https://care.storehub.com/en/articles/6243111-how-to-set-up-product-modifiers-variants"
+    },
+    {
+      "feature": "How to Set Up Your Bixolon Label Printer and Print Barcodes (Desktop)",
+      "category": "Products & Inventory",
+      "who_its_for": "StoreHub merchants using a Bixolon SLP-DX220 label printer with a Windows computer to create and print barcode labels for their products.",
+      "what_it_does": "This guide shows you how to set up your Bixolon label printer, install the necessary software on your Windows computer, prepare your product list from StoreHub BackOffice, design custom barcode labels, and connect the printer to your StoreHub POS system.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5719543-how-to-set-up-your-bixolon-label-printer-and-print-barcodes-desktop"
+    },
+    {
+      "feature": "How to Track and Report Stock Loss",
+      "category": "Products & Inventory",
+      "who_its_for": "StoreHub merchants who want to see what stock is going to waste (e.g. expired, damaged, or unsold), understand the cost and revenue impact, and use the data to reduce stock loss and improve ordering.",
+      "what_it_does": "This article explains how to track and report inventory stock loss in BackOffice. Stock loss is recorded when you run a stock take and the actual count is less than the system quantity; those shortages appear in the Stock Loss Report.",
+      "learn_more_url": "https://care.storehub.com/en/articles/11033288-how-to-track-and-report-stock-loss"
+    },
+    {
+      "feature": "How to Transfer Stock Between Stores",
+      "category": "Products & Inventory",
+      "who_its_for": "Merchants, store managers, and outlet teams who send or receive stock between stores and need accurate stock records in BackOffice.",
+      "what_it_does": "This article covers creating and sending stock transfers from a source store to a destination store: choosing source and destination, adding items (including by CSV and for serialized products), and saving as draft, sending, or marking as shipped. It also covers the setting that controls whether outgoing stock transfers are allowed when product quantity is zero or negative.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726861-how-to-transfer-stock-between-stores"
+    },
+    {
+      "feature": "How to Use the Bixolon Label Artist Mobile App to Print Barcodes",
+      "category": "Products & Inventory",
+      "who_its_for": "StoreHub merchants using the Bixolon Label Artist mobile app on an iPad or Android device to quickly create and print barcode labels.",
+      "what_it_does": "This guide shows you how to download the Bixolon Label Artist mobile app, connect it to your Bixolon label printer, and create and print simple barcode labels directly from your mobile device.",
+      "learn_more_url": "https://care.storehub.com/en/articles/11079545-how-to-use-the-bixolon-label-artist-mobile-app-to-print-barcodes"
+    },
+    {
+      "feature": "[TH] How to Export the Goods & Raw Materials Report",
+      "category": "Reports & Insights",
+      "who_its_for": "StoreHub merchants in Thailand who need to export the Goods & Raw Materials report to comply with the Thailand Revenue Code.",
+      "what_it_does": "The Goods & Raw Materials report is a yearly stock movement report required by the Thailand Revenue Code. This guide explains how to give employees access to the report, export it for one or more stores, and read the data inside the downloaded file.",
+      "learn_more_url": "https://care.storehub.com/en/articles/11455693-th-how-to-export-the-goods-raw-materials-report"
+    },
+    {
+      "feature": "How to Set Up Employee Security and Shift Reports on POS",
+      "category": "Reports & Insights",
+      "who_its_for": "StoreHub merchants and store managers who need to track employee attendance (clock in/out), enable face capture for attendance verification, require manager PIN for transaction approvals, view or print shift reports, or set up employee discounts on POS.",
+      "what_it_does": "This article covers employee attendance, security, and related features on POS. You will learn how to clock in and out for attendance tracking, enable face capture for attendance verification, set up manager PIN requirements for manual transaction approvals, view and print shift reports, and offer employee discounts (automated via BackOffice or manual on POS).",
+      "learn_more_url": "https://care.storehub.com/en/articles/6363419-how-to-set-up-employee-security-and-shift-reports-on-pos"
+    },
+    {
+      "feature": "How to Understand and Customize Your StoreHub Reports",
+      "category": "Reports & Insights",
+      "who_its_for": "StoreHub merchants who want to learn how to navigate, filter, and understand the various reports available in their BackOffice to make informed business decisions.",
+      "what_it_does": "This guide shows you how to access your StoreHub reports, understand the data presented, use powerful filtering and grouping options to customize your views, and export reports for your records. Mastering these features will help you track your sales, manage inventory, and understand your business performance better.",
+      "learn_more_url": "https://care.storehub.com/en/articles/8600136-how-to-understand-and-customize-your-storehub-reports"
+    },
+    {
+      "feature": "How to Understand Differences in Sales Reports",
+      "category": "Reports & Insights",
+      "who_its_for": "StoreHub merchants who are confused by different numbers in their reports, need to combine online and offline sales data, or want to fix tallying errors.",
+      "what_it_does": "This guide explains why your daily sales report or Z-reading doesn't match your transaction logs (usually due to refunds or cancellations) and shows you exactly how to find and fix them using your StoreHub BackOffice and a simple spreadsheet.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726887-how-to-understand-differences-in-sales-reports"
+    },
+    {
+      "feature": "How to Understand Your Dashboard Sales Comparisons",
+      "category": "Reports & Insights",
+      "who_its_for": "StoreHub merchants who use the BackOffice dashboard and want to know how sales for \"Today\", \"This Week\", and \"This Month\" are compared so they can read their performance correctly.",
+      "what_it_does": "Your BackOffice dashboard shows sales comparisons for Today, This Week, and This Month. The figures are now compared like-for-like: each period is compared to the same length of time in the previous period, up to the current time.",
+      "learn_more_url": "https://care.storehub.com/en/articles/11374249-how-to-understand-your-dashboard-sales-comparisons"
+    },
+    {
+      "feature": "How to Understand Your PH Shift Report",
+      "category": "Reports & Insights",
+      "who_its_for": "StoreHub merchants in the Philippines using a BIR-compliant POS system to track daily sales, tax-exempt transactions (SC/PWD), and cash drawer movements.",
+      "what_it_does": "This guide explains how to read your 'Shift Report' in the StoreHub BackOffice. For Philippine businesses, this report is essential for daily reconciliation and ensuring that VAT-able and VAT-exempt sales (like Senior Citizen or PWD discounts) are recorded correctly according to BIR standards.",
+      "learn_more_url": "https://care.storehub.com/en/articles/13399077-how-to-understand-your-ph-shift-report"
+    },
+    {
+      "feature": "How to Understand Your Shift Report",
+      "category": "Reports & Insights",
+      "who_its_for": "StoreHub merchants and managers who need to review daily sales, cash drawer activities, and transaction summaries for each shift to ensure accurate reconciliation and operational efficiency.",
+      "what_it_does": "This guide shows you how to access and read your 'Shift Report' in the StoreHub BackOffice. The 'Shift Report' provides a detailed summary of all activities that occurred between a POS register's opening and closing times, including sales, payment breakdowns, discounts, and cash drawer movements.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5850192-how-to-understand-your-shift-report"
+    },
+    {
+      "feature": "How to Understand Your StoreHub Sales Reports",
+      "category": "Reports & Insights",
+      "who_its_for": "StoreHub merchants who want to understand the different types of sales reports available and why they are important for managing their business.",
+      "what_it_does": "This guide introduces you to StoreHub's sales reports, explaining what they are and how they can help you make smart business decisions. You'll learn about the different types of reports available in your BackOffice.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726816-how-to-understand-your-storehub-sales-reports"
+    },
+    {
+      "feature": "How to Understand Your Tax Report",
+      "category": "Reports & Insights",
+      "who_its_for": "StoreHub merchants who need to review and reconcile the tax collected on their sales transactions for accounting and compliance purposes.",
+      "what_it_does": "This guide shows you how to access and understand your 'Tax Report' in the StoreHub BackOffice. You'll learn how to interpret the data, use filters to narrow down information, and export the report for your records.",
+      "learn_more_url": "https://care.storehub.com/en/articles/11551986-how-to-understand-your-tax-report"
+    },
+    {
+      "feature": "How to Understand Your Z-Reading Report",
+      "category": "Reports & Insights",
+      "who_its_for": "StoreHub merchants in the Philippines who need to perform daily reconciliation and maintain a cumulative record of sales, taxes, and transaction counts for BIR (Bureau of Internal Revenue) compliance.",
+      "what_it_does": "The 'Z-Reading Report' is the final summary of all business activities at the end of an operational day. Unlike a Shift Report, which can happen multiple times a day, the 'Z-Reading' resets the daily totals and updates the 'Accumulated Sales' (Grand Total) required for your BIR sales books.",
+      "learn_more_url": "https://care.storehub.com/en/articles/13399056-how-to-understand-your-z-reading-report"
+    },
+    {
+      "feature": "How to View and Customize Your StoreHub Sales Reports",
+      "category": "Reports & Insights",
+      "who_its_for": "StoreHub merchants who want to access, understand, and customize various sales reports in their BackOffice to track business performance.",
+      "what_it_does": "This comprehensive guide shows you how to view and customize all the different sales reports available in your StoreHub BackOffice. You'll learn how to find specific data like sales by product, payment method, employee, and more, helping you make informed decisions for your business.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726837-how-to-view-and-customize-your-storehub-sales-reports"
+    },
+    {
+      "feature": "How to View and Download BIR Reports (POS & BackOffice)",
+      "category": "Reports & Insights",
+      "who_its_for": "StoreHub merchants in the Philippines. This guide covers reporting workflows for both Philippines businesses.",
+      "what_it_does": "This comprehensive guide explains how to access and understand your essential BIR-mandated reports.",
+      "learn_more_url": "https://care.storehub.com/en/articles/13398964-how-to-view-and-download-bir-reports-pos-backoffice"
+    },
+    {
+      "feature": "Understanding Recent Changes to BackOffice Reports",
+      "category": "Reports & Insights",
+      "who_its_for": "StoreHub merchants who are familiar with the previous BackOffice interface and want to understand the recent updates to the 'Reports' section.",
+      "what_it_does": "This article provides an overview of the latest improvements and changes introduced to your StoreHub BackOffice 'Reports' section. It highlights key relocations and removals to help you navigate the updated interface.",
+      "learn_more_url": "https://care.storehub.com/en/articles/8778403-understanding-recent-changes-to-backoffice-reports"
+    },
+    {
+      "feature": "How to Manage Your Employees",
+      "category": "Employees & Staff",
+      "who_its_for": "StoreHub merchants who need to add new staff, update employee details, remove old staff, and control what their employees can do on the StoreHub POS app and in the BackOffice.",
+      "what_it_does": "This guide shows you how to add new employees, update their information, remove them from your system, and set their access levels for both the StoreHub POS app and the BackOffice. Managing employee access helps you keep your business secure and ensures staff only have the permissions they need.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726832-how-to-manage-your-employees"
+    },
+    {
+      "feature": "How to Track Employee Activities with the Activity Log",
+      "category": "Employees & Staff",
+      "who_its_for": "StoreHub merchants who want to monitor staff actions on the POS app and BackOffice, audit transactions, and ensure accountability.",
+      "what_it_does": "This guide explains how to use the Employee Activity Log (also known as the Audit Trail on the POS for PH) in both your StoreHub BackOffice and on the POS app. This log helps you track all actions performed by your employees, including sales, refunds, discounts, and manager approvals.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726799-how-to-track-employee-activities-with-the-activity-log"
+    },
+    {
+      "feature": "How to View and Manage Employee Timesheets",
+      "category": "Employees & Staff",
+      "who_its_for": "StoreHub merchants who need to track employee working hours, manage shifts, and prepare payroll information.",
+      "what_it_does": "This guide will show you how to view, export, and manage your employees' working hours using the 'Timesheets' feature in your StoreHub BackOffice. You'll learn how to see who worked when, make changes to shifts, and add new shifts.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726820-how-to-view-and-manage-employee-timesheets"
+    },
+    {
+      "feature": "How to Activate and Manage Your KDS and NCS Licenses",
+      "category": "Hardware & Devices",
+      "who_its_for": "StoreHub merchants who have purchased Kitchen Display System (KDS) or Number Calling System (NCS) licenses and need to activate or manage them for their stores.",
+      "what_it_does": "This guide explains how to activate and deactivate your Kitchen Display System (KDS) and Number Calling System (NCS) licenses in your StoreHub BackOffice. Activating these licenses is the first step to using KDS and NCS to improve your store's operations.",
+      "learn_more_url": "https://care.storehub.com/en/articles/10699707-how-to-activate-and-manage-your-kds-and-ncs-licenses"
+    },
+    {
+      "feature": "How To Manage Kiosk Order Flow and Table Service",
+      "category": "Hardware & Devices",
+      "who_its_for": "F&B merchants who want to offer table delivery or counter pickup for Kiosk orders using Kitchen Printers, the Kitchen Display System (KDS), or the Number Calling System (NCS).",
+      "what_it_does": "When customers place orders on your Kiosk, those orders flow through your restaurant systems differently depending on whether they chose table delivery, counter pickup, or takeaway. Understanding these workflows ensures smooth operations and accurate order fulfillment.",
+      "learn_more_url": "https://care.storehub.com/en/articles/14429345-how-to-manage-kiosk-order-flow-and-table-service"
+    },
+    {
+      "feature": "How to Manage Network Settings for Your StoreHub POS and Printer",
+      "category": "Hardware & Devices",
+      "who_its_for": "StoreHub merchants using Android or iPad POS devices who need to configure or troubleshoot their network connection (Ethernet or Wi-Fi) for stable POS and printer operations.",
+      "what_it_does": "This guide explains how to set up and manage your network connection (Ethernet or Wi-Fi) as the default for your Android or iPad POS device. A stable network is essential for your StoreHub POS system and connected printers to work correctly.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5765293-how-to-manage-network-settings-for-your-storehub-pos-and-printer"
+    },
+    {
+      "feature": "How to Set Up and Customize Your StoreHub Kiosk",
+      "category": "Hardware & Devices",
+      "who_its_for": "StoreHub merchants who have purchased a Kiosk license and are setting up their branding and menu for the first time.",
+      "what_it_does": "The StoreHub Kiosk is a self-service ordering solution that allows your customers to browse your menu, customize their orders, and complete payments independently- without staff assistance. By reducing counter queues and freeing up your team to focus on food preparation and service, the Kiosk helps you serve more customers efficiently during peak hours.",
+      "learn_more_url": "https://care.storehub.com/en/articles/14410368-how-to-set-up-and-customize-your-storehub-kiosk"
+    },
+    {
+      "feature": "How to Set Up and Manage POS Hardware",
+      "category": "Hardware & Devices",
+      "who_its_for": "StoreHub merchants who need to set up, configure, or troubleshoot their POS register hardware, including SIM card installation, network settings (static IP), and device warranty.",
+      "what_it_does": "This article covers the hardware side of your POS register. You will learn how to install a SIM card for mobile data, set a static IP address for network stability, troubleshoot common register and peripheral issues, and manage your device warranty and repairs.",
+      "learn_more_url": "https://care.storehub.com/en/articles/6364094-how-to-set-up-and-manage-pos-hardware"
+    },
+    {
+      "feature": "How to Set Up and Use Your Kitchen Display System (KDS)",
+      "category": "Hardware & Devices",
+      "who_its_for": "StoreHub merchants using the POS system in F&B or retail environments who want to set up, configure, and use a Kitchen Display System (KDS) to manage orders.",
+      "what_it_does": "This guide will show you how to download, set up, and use your Kitchen Display System (KDS) app. You'll learn how to pair it with your StoreHub POS, customize its display settings, and understand its features to streamline your kitchen operations.",
+      "learn_more_url": "https://care.storehub.com/en/articles/8385457-how-to-set-up-and-use-your-kitchen-display-system-kds"
+    },
+    {
+      "feature": "How to Set Up and Use Your Number Calling System (NCS)",
+      "category": "Hardware & Devices",
+      "who_its_for": "StoreHub merchants using the POS system in F&B or retail environments who want to set up and use a Number Calling System (NCS) to manage customer queues and order pickups.",
+      "what_it_does": "This guide will show you how to set up and use your Number Calling System (NCS). You'll learn how to connect the Mi TV Stick to your TV, install the NCS app, pair it with your StoreHub POS, and understand its features to improve customer communication and order flow.",
+      "learn_more_url": "https://care.storehub.com/en/articles/9335210-how-to-set-up-and-use-your-number-calling-system-ncs"
+    },
+    {
+      "feature": "How to Set Up Your StoreHub Printer",
+      "category": "Hardware & Devices",
+      "who_its_for": "StoreHub merchants using the POS system in F&B or retail environments who need to connect a receipt or kitchen printer to their POS device (Android, iPad, or StoreHub Prime D2).",
+      "what_it_does": "This guide shows you how to connect different types of printers (LAN, USB, and Bluetooth) to your StoreHub POS device. It also includes important information on recommended printers and how to maintain them.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5727001-how-to-set-up-your-storehub-printer"
+    },
+    {
+      "feature": "How to Update Your StoreHub POS Device and App",
+      "category": "Hardware & Devices",
+      "who_its_for": "StoreHub merchants using Android POS devices (Sunmi T2/D2, iMin D4/D1) who need to update their device's operating system or the StoreHub POS app.",
+      "what_it_does": "Keeping your StoreHub POS device and app updated is important for smooth operations, new features, and security. This guide provides step-by-step instructions on how to update the operating system (OS) on your Sunmi T2/D2 and iMin D4/D1 devices, as well as how to update your StoreHub POS app to the latest version.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5791848-how-to-update-your-storehub-pos-device-and-app"
+    },
+    {
+      "feature": "How to Wall Mount Your iMin Swan 1K Kitchen Display System",
+      "category": "Hardware & Devices",
+      "who_its_for": "StoreHub merchants who need to physically install their iMin Swan 1K Kitchen Display System (KDS) onto a wall.",
+      "what_it_does": "This guide provides step-by-step instructions for securely mounting your iMin Swan 1K KDS directly to a wall or using a separate wall bracket. Proper installation ensures your KDS is stable and positioned correctly for your kitchen staff.",
+      "learn_more_url": "https://care.storehub.com/en/articles/10101425-how-to-wall-mount-your-imin-swan-1k-kitchen-display-system"
+    },
+    {
+      "feature": "Step 1: How to Set Up Your F&B Hardware",
+      "category": "Hardware & Devices",
+      "who_its_for": "",
+      "what_it_does": "This guide provides step-by-step instructions to assemble your POS device, connect it to power and your network, and set up essential peripherals. You can follow the video for your model or use the detailed written steps below.",
+      "learn_more_url": "https://care.storehub.com/en/articles/11863703-step-1-how-to-set-up-your-f-b-hardware"
+    },
+    {
+      "feature": "Step 1: How to Set Up Your Retail Hardware",
+      "category": "Hardware & Devices",
+      "who_its_for": "",
+      "what_it_does": "This guide provides step-by-step instructions to assemble your POS device, connect it to power and your network, and set up essential peripherals. You can follow the video for your model or use the detailed written steps below.",
+      "learn_more_url": "https://care.storehub.com/en/articles/11864258-step-1-how-to-set-up-your-retail-hardware"
+    },
+    {
+      "feature": "How to Export Accounting Systems Sales Data",
+      "category": "Integrations & Add-ons",
+      "who_its_for": "StoreHub merchants who use an accounting system (such as SQL, AutoCount, Financio, Xero, or QuickBooks) and need to export sales data from BackOffice in a format their accounting system can use.",
+      "what_it_does": "This article explains how to find and use the export options in BackOffice so you can send your sales data to your accounting system. StoreHub supports exports for SQL, AutoCount, Financio, Xero, and QuickBooks Online.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726800-how-to-export-accounting-systems-sales-data"
+    },
+    {
+      "feature": "How to Enable BIR Compliance and Configure Receipt Details",
+      "category": "Compliance (e-Invoice / BIR)",
+      "who_its_for": "StoreHub merchants in the Philippines who need to set up their Point-of-Sale (POS) system and BackOffice to comply with Bureau of Internal Revenue (BIR) regulations.",
+      "what_it_does": "This guide shows you how to enable BIR-compliant settings for your StoreHub account and individual stores. You'll also learn how to configure essential receipt information like your Company Name, Tax Identification Number (TIN), Machine Identification Number (MIN), and Serial Number, which are required by BIR.",
+      "learn_more_url": "https://care.storehub.com/en/articles/13398151-how-to-enable-bir-compliance-and-configure-receipt-details"
+    },
+    {
+      "feature": "How to Get StoreHub e-Invoices for Expenses",
+      "category": "Compliance (e-Invoice / BIR)",
+      "who_its_for": "All StoreHub merchants in Malaysia who pay for StoreHub services. Merchants who use StoreHub's online channels (Webstore, Beep Delivery) and receive payouts. Merchants who need e-Invoices from StoreHub for their own business accounting and tax compliance.",
+      "what_it_does": "This article explains how StoreHub merchants in Malaysia can receive official, LHDN-compliant e-Invoices from StoreHub. These e-Invoices are for payments you make to StoreHub, not for sales you make to customers.",
+      "learn_more_url": "https://care.storehub.com/en/articles/11693031-how-to-get-storehub-e-invoices-for-expenses"
+    },
+    {
+      "feature": "How to Manage e-Invoice Transactions",
+      "category": "Compliance (e-Invoice / BIR)",
+      "who_its_for": "StoreHub merchants managing daily sales, cancellations, and refunds who need to ensure their e-invoice transactions are compliant with LHDN requirements.",
+      "what_it_does": "This guide will show you how to handle the day-to-day tasks of e-invoicing: giving e-invoices to your customers, and correctly processing any cancellations or refunds. Note: StoreHub has updated the refund process (Credit Notes) to ensure compliance with LHDN (IRBM) rules.",
+      "learn_more_url": "https://care.storehub.com/en/articles/9614488-how-to-manage-e-invoice-transactions"
+    },
+    {
+      "feature": "How to Set Up & Manage e-Invoice Settings",
+      "category": "Compliance (e-Invoice / BIR)",
+      "who_its_for": "StoreHub merchants in Malaysia who need to set up their e-invoicing system, manage their company profile, configure general e-invoice settings, and assign product classification codes.",
+      "what_it_does": "This comprehensive guide shows you how to set up your e-invoicing system in StoreHub and on the LHDN MyInvois portal. You'll learn how to appoint StoreHub as your intermediary, create and validate your company profile, link your stores, configure essential e-invoice settings, and assign the mandatory product classification codes to your items.",
+      "learn_more_url": "https://care.storehub.com/en/articles/9463916-how-to-set-up-manage-e-invoice-settings"
+    },
+    {
+      "feature": "How to Manage Customers in BackOffice",
+      "category": "BackOffice & Setup",
+      "who_its_for": "StoreHub merchants who want to add, edit, or delete customer profiles in BackOffice, organize customers with tags, and view purchase histories.",
+      "what_it_does": "This article covers managing your customer database in BackOffice. You can add customer profiles, edit their details, organize customers using tags, and view purchase history.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726811-how-to-manage-customers-in-backoffice"
+    },
+    {
+      "feature": "How to Manage Receipts and Kitchen Dockets on POS",
+      "category": "BackOffice & Setup",
+      "who_its_for": "StoreHub merchants who need to print, reprint, or email receipts; manage kitchen dockets (reprints for open orders, show employee names); or customise receipt and kitchen docket settings on their POS register or from BackOffice.",
+      "what_it_does": "This article covers receipts and kitchen dockets on your StoreHub POS. You will learn how to enable automatic receipt printing, reprint or email a receipt, set up A4 receipt printing, reprint kitchen dockets for open orders, display employee names on kitchen dockets and order summaries, customise font size on receipts and kitchen dockets, and email a receipt from BackOffice.",
+      "learn_more_url": "https://care.storehub.com/en/articles/8841821-how-to-manage-receipts-and-kitchen-dockets-on-pos"
+    },
+    {
+      "feature": "How to Record Wastage in BackOffice",
+      "category": "BackOffice & Setup",
+      "who_its_for": "Store owners, managers, and employees who need to log product wastage across their stores.",
+      "what_it_does": "BackOffice now includes a complete wastage management solution. You can log wasted products, track the financial impact, and view analytics that show where and why waste is happening, all from one place.",
+      "learn_more_url": "https://care.storehub.com/en/articles/14043501-how-to-record-wastage-in-backoffice"
+    },
+    {
+      "feature": "How to Set Up and Access BackOffice",
+      "category": "BackOffice & Setup",
+      "who_its_for": "StoreHub merchants who need to create a BackOffice account, log in, change their language, or understand browser requirements and support access.",
+      "what_it_does": "This article covers how to sign up for a BackOffice account, log in, and change your language. It also explains which browsers work with BackOffice, why keeping your browser up to date matters, and what happens when StoreHub support needs to access your BackOffice to help you.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726817-how-to-set-up-and-access-backoffice"
+    },
+    {
+      "feature": "How to Set Up and Manage Kitchen Stations and Dockets",
+      "category": "BackOffice & Setup",
+      "who_its_for": "StoreHub merchants running an F&B business who need to route orders to the right kitchen or bar printers and customise how kitchen dockets are printed.",
+      "what_it_does": "Kitchen stations let you send orders to different printers based on what was ordered. For example, food orders go to the kitchen printer and drink orders go to the bar printer.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726888-how-to-set-up-and-manage-kitchen-stations-and-dockets"
+    },
+    {
+      "feature": "How to Set Up F&B Operating Hours",
+      "category": "BackOffice & Setup",
+      "who_its_for": "StoreHub merchants running an F&B business who need to set their store's closing time so that daily sales reports are recorded correctly.",
+      "what_it_does": "If your F&B store operates past midnight, you need to tell StoreHub when your business day ends. The closing time setting controls how BackOffice groups your sales into daily reports and directly affects your X and Z readings for daily reconciliation.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726877-how-to-set-up-f-b-operating-hours"
+    },
+    {
+      "feature": "Step 2: How to Set Up Your F&B BackOffice for the First Time",
+      "category": "BackOffice & Setup",
+      "who_its_for": "",
+      "what_it_does": "This is the second step in setting up your F&B store. Before starting, make sure you have completed setting up your hardware.",
+      "learn_more_url": "https://care.storehub.com/en/articles/9973784-step-2-how-to-set-up-your-f-b-backoffice-for-the-first-time"
+    },
+    {
+      "feature": "Step 2: How to Set Up Your Retail BackOffice for the First Time",
+      "category": "BackOffice & Setup",
+      "who_its_for": "",
+      "what_it_does": "This is the second step in setting up your retail store. Before starting, make sure you have completed setting up your hardware.",
+      "learn_more_url": "https://care.storehub.com/en/articles/9973750-step-2-how-to-set-up-your-retail-backoffice-for-the-first-time"
+    },
+    {
+      "feature": "[TH] How to Register Your POS with the Thai Revenue Department",
+      "category": "POS App",
+      "who_its_for": "StoreHub merchants in Thailand who must register their POS with the Thai Revenue Department so in-store sales are reported in line with local tax rules.",
+      "what_it_does": "This guide lists the documents you typically prepare before you register your StoreHub POS with the Thai Revenue Department. Registration is handled through your local Revenue Department office.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5727104-th-how-to-register-your-pos-with-the-thai-revenue-department"
+    },
+    {
+      "feature": "How to Install the Shifty Mobile App",
+      "category": "POS App",
+      "who_its_for": "All StoreHub merchants and employees who need to access Shifty on their mobile phones.",
+      "what_it_does": "Shifty does not require a download from the App Store or Google Play. Instead, it is a web app that you install directly from your internet browser.",
+      "learn_more_url": "https://care.storehub.com/en/articles/13670387-how-to-install-the-shifty-mobile-app"
+    },
+    {
+      "feature": "How to Manage Customers on POS",
+      "category": "POS App",
+      "who_its_for": "StoreHub merchants who need to add customers to transactions, edit customer details, or set up QR-based loyalty redemption on POS.",
+      "what_it_does": "This article covers how to manage customer records directly from your POS register. You will learn how to add new customers, select existing customers, add customers via QR code or barcode scanning, edit customer details, and set up the QR Display for Loyalty Redemption feature so customers can redeem cashback by scanning a QR code.",
+      "learn_more_url": "https://care.storehub.com/en/articles/6363996-how-to-manage-customers-on-pos"
+    },
+    {
+      "feature": "How to Manage Receipt Settings",
+      "category": "POS App",
+      "who_its_for": "StoreHub merchants who want to customize their customer receipts, including creating different templates for thermal or A4 printers, assigning them to specific stores, and activating sequential receipt numbering for better tracking.",
+      "what_it_does": "This guide will show you how to create, edit, and delete receipt templates, assign them to your stores, and activate sequential receipt numbers in your StoreHub BackOffice. Customizing your receipts helps you provide clear information to customers and maintain organized sales records.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726804-how-to-manage-receipt-settings"
+    },
+    {
+      "feature": "How to Manage Time Off and Shift Coverage",
+      "category": "POS App",
+      "who_its_for": "Employees requesting leave and Managers approving time off.",
+      "what_it_does": "Shifty has a unique \"Swap Opportunity\" system. When an employee requests time off for a day they are scheduled to work, the system automatically offers that shift to other staff to ensure the store stays covered.",
+      "learn_more_url": "https://care.storehub.com/en/articles/13670392-how-to-manage-time-off-and-shift-coverage"
+    },
+    {
+      "feature": "How to Manage Your POS Layouts",
+      "category": "POS App",
+      "who_its_for": "StoreHub merchants who want to customize how products appear on their POS app, including adding categories, arranging items, and setting colors for easy navigation during sales.",
+      "what_it_does": "This guide will show you how to create new POS layouts, edit existing ones (including adding categories, arranging products, and color-coding), rename layouts, and delete them in your StoreHub BackOffice. You'll also learn how to sync these changes to your POS app.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726853-how-to-manage-your-pos-layouts"
+    },
+    {
+      "feature": "How to Manage Your POS Registers",
+      "category": "POS App",
+      "who_its_for": "StoreHub merchants who need to add, update, or remove their Point-of-Sale (POS) registers (devices) in the BackOffice, and understand how to activate them.",
+      "what_it_does": "This guide will show you how to add new POS registers, edit their details, and remove them from your StoreHub BackOffice. Managing your registers correctly ensures your POS devices are ready for sales and properly linked to your stores.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726840-how-to-manage-your-pos-registers"
+    },
+    {
+      "feature": "How to Perform Transactions on POS",
+      "category": "POS App",
+      "who_its_for": "StoreHub merchants who need to process basic sales, accept payments, split bills, manage cash in their drawer, use a GHL payment terminal, or view past transactions in BackOffice.",
+      "what_it_does": "This article covers the basic transaction workflow on your POS register. You will learn how to create orders, complete sales using different payment methods (cash, card, GHL terminal), split payments, enable cash rounding, manage cash in your drawer with Pay In and Pay Out, and view your transaction history in BackOffice.",
+      "learn_more_url": "https://care.storehub.com/en/articles/9459191-how-to-perform-transactions-on-pos"
+    },
+    {
+      "feature": "How to Set Up and Update Your POS App",
+      "category": "POS App",
+      "who_its_for": "StoreHub merchants setting up, updating, or syncing the StoreHub POS app on iPad or Android devices.",
+      "what_it_does": "This article covers everything you need to get the StoreHub POS app running on your device. You will learn how to download the app on iPad, keep the app updated (including on StoreHub Android POS, where the app is pre-installed), sync data between your POS and BackOffice, and fix common app issues like crashes and storage alerts.",
+      "learn_more_url": "https://care.storehub.com/en/articles/11483163-how-to-set-up-and-update-your-pos-app"
+    },
+    {
+      "feature": "How to Set Up and Use Table Layout on POS",
+      "category": "POS App",
+      "who_its_for": "StoreHub merchants in F&B who need to create floor layouts, manage tables, merge or split orders between tables, and move orders to different tables.",
+      "what_it_does": "This article covers everything about table management on your POS register. You will learn how to enable table layout, create floors and tables, use the table layout for daily operations, merge orders and tables, split orders and tables, and move orders to different tables.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726857-how-to-set-up-and-use-table-layout-on-pos"
+    },
+    {
+      "feature": "How to Set Up F&B Checkout Options",
+      "category": "POS App",
+      "who_its_for": "StoreHub merchants running an F&B business who want to assign table numbers or auto-generate queue numbers at checkout.",
+      "what_it_does": "StoreHub lets you add table numbers or queue numbers to your orders at checkout. Table numbers help your staff deliver orders to the right table.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726879-how-to-set-up-f-b-checkout-options"
+    },
+    {
+      "feature": "How to Set Up Tables and QR Codes",
+      "category": "POS App",
+      "who_its_for": "F&B merchants who use QR Order and Pay for 'Dine In' and need to set up tables, generate the QR codes that customers scan, and (optionally) collect a pax count when customers start ordering.",
+      "what_it_does": "Every Dine In QR order must map to a table. You can use fixed stickers (static) or time limited slips from the receipt printer (dynamic).",
+      "learn_more_url": "https://care.storehub.com/en/articles/9684912-how-to-set-up-tables-and-qr-codes"
+    },
+    {
+      "feature": "How to Set Up Your POS Register",
+      "category": "POS App",
+      "who_its_for": "StoreHub merchants setting up a new POS register for the first time, including inspecting a hardware shipment from StoreHub (when applicable), connecting printers, cash drawers, and network cables.",
+      "what_it_does": "This article walks you through the first-time physical setup of your POS register. You will learn how to inspect your hardware shipment when it arrives, connect your receipt printer to your router, power on your register, set up printing, and connect your cash drawer.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5727081-how-to-set-up-your-pos-register"
+    },
+    {
+      "feature": "How to Set Up Your StoreHub POS Register (Download, Activate, Deactivate)",
+      "category": "POS App",
+      "who_its_for": "StoreHub merchants who are setting up a new Android POS register (like Sunmi or iMin devices) or need to reactivate an existing one. This guide helps you get your POS device ready to process sales.",
+      "what_it_does": "This guide shows you how to download and install the StoreHub POS app on your Android register, activate your register to start selling, and deactivate it if you need to move it or stop using it.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726666-how-to-set-up-your-storehub-pos-register-download-activate-deactivate"
+    },
+    {
+      "feature": "How to Sign In, Sign Out, and Manage Shifts on POS",
+      "category": "POS App",
+      "who_its_for": "StoreHub merchants and employees who need to sign in to the register, open and close shifts, and manage the till (cash float) on POS.",
+      "what_it_does": "This article covers using the register and managing the till. You will learn how to sign in and sign out (who is on the register; one person at a time), open and close shifts (when the till day starts and ends; float in/out), and enable the close-last-shift reminder, including setting the closing time of operations in BackOffice.",
+      "learn_more_url": "https://care.storehub.com/en/articles/6363457-how-to-sign-in-sign-out-and-manage-shifts-on-pos"
+    },
+    {
+      "feature": "How to Understand and Set Up Multiple Register Sync (MRS)",
+      "category": "POS App",
+      "who_its_for": "StoreHub merchants in F&B businesses who want to use multiple POS devices to take orders and process payments more efficiently.",
+      "what_it_does": "This guide will help you understand what Multiple Register Sync (MRS) is, why it's useful for your business, and what you need to get started. You'll learn about the requirements for MRS and how to set it up in your BackOffice and on your StoreHub POS devices.",
+      "learn_more_url": "https://care.storehub.com/en/articles/8074257-how-to-understand-and-set-up-multiple-register-sync-mrs"
+    },
+    {
+      "feature": "Setting Up Your Organization in Shifty",
+      "category": "POS App",
+      "who_its_for": "Business owners and administrators setting up Shifty for the first time for retail or F&B outlets.",
+      "what_it_does": "This guide will help you set up your business profile, add your store locations, define staff roles, and invite your team. Completing this setup is necessary before you can start scheduling shifts.",
+      "learn_more_url": "https://care.storehub.com/en/articles/13670386-setting-up-your-organization-in-shifty"
+    },
+    {
+      "feature": "Step 3: How to Activate Your POS and Make Your First F&B Sale",
+      "category": "POS App",
+      "who_its_for": "",
+      "what_it_does": "This is the third and final step in setting up your F&B store. Before starting, make sure you have completed Step 1 and Step 2.",
+      "learn_more_url": "https://care.storehub.com/en/articles/11863924-step-3-how-to-activate-your-pos-and-make-your-first-f-b-sale"
+    },
+    {
+      "feature": "Step 3: How to Activate Your POS and Make Your First Retail Sale",
+      "category": "POS App",
+      "who_its_for": "",
+      "what_it_does": "This is the third and final step in setting up your retail store. Before starting, make sure you have completed Step 1 and Step 2.",
+      "learn_more_url": "https://care.storehub.com/en/articles/11864347-step-3-how-to-activate-your-pos-and-make-your-first-retail-sale"
+    },
+    {
+      "feature": "[MY] How to Get Renewal Quotations and Upload Bank Transfer Proof",
+      "category": "Other",
+      "who_its_for": "Malaysian StoreHub merchants with active subscriptions who need to generate renewal quotations or proforma invoices and upload bank transfer payment proof for their StoreHub services.",
+      "what_it_does": "This guide shows Malaysian merchants how to use the self-service billing portal to generate and download renewal quotations or proforma invoices, and then easily upload bank transfer payment proof. This streamlined process helps you get finance approval faster and ensures your subscription renewals are managed efficiently without needing to contact support for every step.",
+      "learn_more_url": "https://care.storehub.com/en/articles/13052984-my-how-to-get-renewal-quotations-and-upload-bank-transfer-proof"
+    },
+    {
+      "feature": "[MY] How to Understand StoreHub Transaction Fees and Taxation",
+      "category": "Other",
+      "who_its_for": "Malaysia merchants who use StoreHub online order channels and want to understand how StoreHub transaction fees relate to SST, how fees are calculated on payouts, and how that compares with other platforms.",
+      "what_it_does": "This article explains whether StoreHub transaction fees follow Malaysian tax rules, whether the fee is taxable, and how StoreHub calculates commission on tax-inclusive order amounts. It includes side-by-side examples so you can compare StoreHub with platforms that quote tax-exclusive commission plus SST.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5727059-my-how-to-understand-storehub-transaction-fees-and-taxation"
+    },
+    {
+      "feature": "[PH] How to Set Up and Manage Amusement Tax",
+      "category": "Other",
+      "who_its_for": "StoreHub merchants in the Philippines who operate businesses that provide entertainment or amusement services (e.g., cinemas, karaoke, theme parks) and need to correctly apply Amusement Tax to their sales.",
+      "what_it_does": "This guide shows you how to set up, apply, and manage the Amusement Tax for your business in the Philippines using your StoreHub BackOffice and POS system. You'll learn how to create a custom Amusement Tax rate, apply it to your products, and understand how it appears on receipts and interacts with special discounts.",
+      "learn_more_url": "https://care.storehub.com/en/articles/10363997-ph-how-to-set-up-and-manage-amusement-tax"
+    },
+    {
+      "feature": "[PH] How to Understand Multi-Channel Payouts",
+      "category": "Other",
+      "who_its_for": "StoreHub merchants operating in the Philippines who accept online payments through multiple channels (GCash, credit card, and others). This guide explains why you receive more than one Payout ID per cycle and how to reconcile them.",
+      "what_it_does": "Unlike Malaysia, Thailand, and Singapore, where all online payments settle through a single gateway into one payout, the Philippines uses different payment providers for each channel. GCash is settled through one provider, credit and debit cards through another.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726784-ph-how-to-understand-multi-channel-payouts"
+    },
+    {
+      "feature": "Emergency Guide If Your Account Is Compromised",
+      "category": "Other",
+      "who_its_for": "StoreHub merchants who suspect their BackOffice account was accessed without permission, who cannot sign in, or who see payout bank details they did not authorize.",
+      "what_it_does": "If you cannot log in to BackOffice or you notice payout bank details changed without your approval, act immediately. This guide explains how to alert StoreHub first, protect your email and StoreHub access, involve police and your bank when needed, and reduce risk afterward.",
+      "learn_more_url": "https://care.storehub.com/en/articles/13052829-emergency-guide-if-your-account-is-compromised"
+    },
+    {
+      "feature": "How to Access and Read Your Payout Summary",
+      "category": "Other",
+      "who_its_for": "StoreHub merchants who want to open, read, and reconcile the Payout Summary in BackOffice. Especially useful if you run multiple stores, sell on both Beep Delivery and Online Store, or need to export payout data for accounting.",
+      "what_it_does": "The Payout Summary in BackOffice shows exactly how each payout is made up: product revenue, delivery revenue, all the fees deducted, and your final net payout. This guide explains where to find the Payout Summary, what each line means, how to break it down by store, and how to export it for your accountant.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726711-how-to-access-and-read-your-payout-summary"
+    },
+    {
+      "feature": "How to Analyze Customer Feedback on Google Reviews",
+      "category": "Other",
+      "who_its_for": "This guide is for users who want to analyze customer feedback more deeply using Review Analytics & Insights. It is especially useful for those who want to understand patterns in customer sentiment, uncover root causes behind feedback, and make data-driven improvements to their business.",
+      "what_it_does": "The Review Analytics & Insights section helps you move beyond daily review handling and into strategic analysis. You'll learn how to read the Topic Overview chart, unlock premium insights, interpret AI-generated summaries, and verify every insight through original reviews.",
+      "learn_more_url": "https://care.storehub.com/en/articles/12947955-how-to-analyze-customer-feedback-on-google-reviews"
+    },
+    {
+      "feature": "How to Contact StoreHub Support",
+      "category": "Other",
+      "who_its_for": "StoreHub merchants who need phone numbers, email, WhatsApp, live chat entry points, or visit information for StoreHub Support and Sales.",
+      "what_it_does": "This article lists every supported way to reach StoreHub: urgent phone support, regional email, WhatsApp, live chat from BackOffice and apps, and headquarters address. Use live chat for most product questions; use phone when you cannot log in or have a time-sensitive payout or delivery issue.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5727105-how-to-contact-storehub-support"
+    },
+    {
+      "feature": "How to Create and Publish Schedules",
+      "category": "Other",
+      "who_its_for": "Managers and Admins responsible for creating staff rosters.",
+      "what_it_does": "This guide covers how to build schedules manually, save time using templates, use AI to auto-fill shifts, and publish the final roster to your team.",
+      "learn_more_url": "https://care.storehub.com/en/articles/13670389-how-to-create-and-publish-schedules"
+    },
+    {
+      "feature": "How to Handle Payout Adjustments",
+      "category": "Other",
+      "who_its_for": "StoreHub merchants who see an 'Adjustment' line on their payout and want to understand what it is, why it was applied, and which order it relates to. Especially useful if you sell through Beep Delivery or Online Store.",
+      "what_it_does": "A payout adjustment is a correction applied to your payout - either crediting you (positive) or charging you (negative). Adjustments usually come from refunds, chargebacks, delivery changes, or cancelled orders.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5727058-how-to-handle-payout-adjustments"
+    },
+    {
+      "feature": "How to Import and Export Customer Data",
+      "category": "Other",
+      "who_its_for": "StoreHub merchants who want to import customer information in bulk using a CSV file, update existing customer records, or export their customer list from BackOffice.",
+      "what_it_does": "This article covers how to import customers into BackOffice using a CSV file, update existing customer records via CSV re-upload, and export your full customer list. For adding customers one at a time, see this article.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726842-how-to-import-and-export-customer-data"
+    },
+    {
+      "feature": "How to Manage and Reply to Google Reviews",
+      "category": "Other",
+      "who_its_for": "Merchants who need to respond to customer feedback and handle daily review tasks.",
+      "what_it_does": "This guide shows you how to use your Review List as your main command center. You’ll learn how to filter for negative feedback, understand AI sentiment tags, and use the AI Smart Reply assistant to write professional responses in seconds- helping you shift from searching for feedback to acting on it.",
+      "learn_more_url": "https://care.storehub.com/en/articles/12947954-how-to-manage-and-reply-to-google-reviews"
+    },
+    {
+      "feature": "How to Manage Your StoreHub Account",
+      "category": "Other",
+      "who_its_for": "StoreHub merchants who need to reset account sales data, transfer account or recover access when the owner is unavailable.",
+      "what_it_does": "This article covers how to reset your sales data, change account ownership, and recover access if you can't log in. These steps help you manage your account settings and resolve common access issues like account suspension or expired subscriptions.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726902-how-to-manage-your-storehub-account"
+    },
+    {
+      "feature": "How to Manage Your StoreHub Subscription",
+      "category": "Other",
+      "who_its_for": "StoreHub merchants who need to activate their trial account, manage their subscription plan, renew their services, update payment details, or cancel their subscription. This guide is for business owners in F&B, retail, or service industries.",
+      "what_it_does": "This guide is your complete resource for managing your StoreHub subscription. It shows you how to activate your account (from trial or self-activation), check your plan details, upgrade your subscription, add or remove extra licenses, manage your credit card information, renew your subscription, and cancel it if needed.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726789-how-to-manage-your-storehub-subscription"
+    },
+    {
+      "feature": "How to Manage Your Stores",
+      "category": "Other",
+      "who_its_for": "StoreHub merchants who need to set up, update, or remove store locations in their BackOffice, including configuring specific access controls for cashiers at each store.",
+      "what_it_does": "This guide shows you how to add new stores, edit existing store details, and delete stores from your StoreHub BackOffice. You'll also learn how to set up 'Cashier Access Control' to manage what your cashiers can do on the POS app at each store.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726867-how-to-manage-your-stores"
+    },
+    {
+      "feature": "How to Manage Your Tax Codes",
+      "category": "Other",
+      "who_its_for": "StoreHub merchants who need to create, update, or remove tax codes for their products and services in the BackOffice.",
+      "what_it_does": "This guide will show you how to create new tax codes, edit existing ones, delete tax codes, and apply them to your products in the StoreHub BackOffice. Setting up your tax codes correctly ensures accurate pricing and compliance for your business.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726893-how-to-manage-your-tax-codes"
+    },
+    {
+      "feature": "How to Monitor Google Review Performance",
+      "category": "Other",
+      "who_its_for": "Business owners who want to track their reputation trends and see how they compare to local competitors.",
+      "what_it_does": "This guide explains the 'Core Metrics' section of your dashboard. You will learn how to read your star rating trends, use date filters, and check your ranking against nearby stores.",
+      "learn_more_url": "https://care.storehub.com/en/articles/12947952-how-to-monitor-google-review-performance"
+    },
+    {
+      "feature": "How to Receive Your Payouts",
+      "category": "Other",
+      "who_its_for": "StoreHub merchants in F&B and retail who sell through Beep Delivery, QR Order & Pay, or Online Store and want to know how, when, and how much they get paid.",
+      "what_it_does": "A payout is the money StoreHub transfers to your bank account after your customers pay for online orders. This guide covers the full payout journey: set up your bank account, understand your country's payout schedule, view your payouts in BackOffice, and see how your final payout amount is calculated.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5727060-how-to-receive-your-payouts"
+    },
+    {
+      "feature": "How to Send SMS to Customers",
+      "category": "Other",
+      "who_its_for": "StoreHub merchants who want to send SMS messages to their customers for promotions, seasonal greetings, or updates.",
+      "what_it_does": "StoreHub lets you send SMS messages to your customers directly from BackOffice. There are two ways to send SMS: Bulk SMS (select customers from your customer list and send a message) One-Time SMS Campaigns (set up a custom campaign through StoreHub Engage with brand name and insights tracking).",
+      "learn_more_url": "https://care.storehub.com/en/articles/7033588-how-to-send-sms-to-customers"
+    },
+    {
+      "feature": "How to Set Up and Manage Service Charges",
+      "category": "Other",
+      "who_its_for": "StoreHub merchants running an F&B business who want to add a service charge to customer orders.",
+      "what_it_does": "Service charge is a fee added to your customers' bills, usually collected by the business and given to employees. This article covers how to enable service charge, set the rate, exclude specific products from service charge, remove service charge from individual transactions (e.g.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726890-how-to-set-up-and-manage-service-charges"
+    },
+    {
+      "feature": "How to Set Up and Use the StoreHub Manager App",
+      "category": "Other",
+      "who_its_for": "StoreHub merchants and store managers who want to manage Beep Delivery orders, update menu availability, perform stock takes, and view sales reports from their smartphones.",
+      "what_it_does": "The StoreHub Manager App is a mobile app that lets you manage your store on the go. You can view and manage Beep Delivery orders, mark menu items as in stock or out of stock, perform stock takes by scanning barcodes, and check your daily sales reports.",
+      "learn_more_url": "https://care.storehub.com/en/articles/6877346-how-to-set-up-and-use-the-storehub-manager-app"
+    },
+    {
+      "feature": "How to Set Up Google Review Management",
+      "category": "Other",
+      "who_its_for": "StoreHub merchants who want to connect their Google Business Profile to the BackOffice dashboard to manage reviews, improve their online reputation, and save time handling customer feedback.",
+      "what_it_does": "Google Review Management is an add-on that connects your StoreHub BackOffice directly to your Google Business Profile. Instead of switching between apps or tabs, you can view, reply to, and analyze all your customer reviews from the same system you use to run your store.",
+      "learn_more_url": "https://care.storehub.com/en/articles/12947947-how-to-set-up-google-review-management"
+    },
+    {
+      "feature": "How to Set Up Variable Pricing and Price Books",
+      "category": "Other",
+      "who_its_for": "StoreHub merchants who need to set variable pricing with minimum and maximum limits, or create price books to offer different prices for different stores, customer groups, or purchase quantities.",
+      "what_it_does": "This article covers two pricing features in BackOffice. Variable pricing lets you set a price range (minimum and maximum) for products where the final price is entered at the register, such as negotiated or weigh-based items.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726844-how-to-set-up-variable-pricing-and-price-books"
+    },
+    {
+      "feature": "How to Set Up Your Customer-Facing Display (CFD)",
+      "category": "Other",
+      "who_its_for": "StoreHub merchants who want to set up a secondary screen to display orders, totals, and promotions to their customers during checkout.",
+      "what_it_does": "A Customer-Facing Display (CFD) is a secondary screen that shows your customers what they are ordering, the total amount, and any promotional content. This article covers how to set up a CFD on Android POS devices with built-in secondary screens, iPad devices using the StoreHub Customer Display app, and the new CFD app with seamless pairing.",
+      "learn_more_url": "https://care.storehub.com/en/articles/5726917-how-to-set-up-your-customer-facing-display-cfd"
+    },
+    {
+      "feature": "How to Use Time Tracking and Timesheets",
+      "category": "Other",
+      "who_its_for": "Employees tracking their work hours and Managers reviewing payroll data.",
+      "what_it_does": "This guide explains how to clock in and out using the Shifty app, how to take breaks, and how managers can correct time errors.",
+      "learn_more_url": "https://care.storehub.com/en/articles/13670390-how-to-use-time-tracking-and-timesheets"
+    }
+  ]
+}

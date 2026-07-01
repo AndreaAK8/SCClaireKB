@@ -1,0 +1,23 @@
+# [MY/PH] ONB: Success Onboarding Process Overview
+
+## Article metadata
+
+| Field | Value |
+|---|---|
+| Article ID | `5727371` |
+| Public URL | https://care.storehub.com/en/articles/5727371-my-ph-onb-success-onboarding-process-overview |
+| State | **published** |
+| Locale | en |
+| Created in Intercom | 2021-11-12 09:33 UTC |
+| Last updated in Intercom | 2026-03-13 03:55 UTC |
+| Cached at | 2026-05-21 11:47 UTC |
+
+## FIN performance (last 6 months)
+
+_FIN has not cited this article in the last 6 months._
+
+## Body
+
+```html
+<p><b>Effective Date:</b> 24-Feb-2021</p><p><b>Prepa</b><b>red by:</b> Brenda Chan</p><p><b>Purpose and Scope</b></p><ul><li><p>The purpose of article is to give an overview of the Success Onboarding Process, displaying related playbooks, milestones, tasks and involved roles.</p></li></ul><p><b>Responsibilities</b></p><ul><li><p>ONB CSM will be utilizing this article.</p></li><li><p>This process applies to all onboarding merchants from all deal segments, with or without paid VIP Services offered, in all countries.</p></li></ul><p><b>Definition</b></p><p><b>ONB :</b> Onboarding</p><p><b>CSM :</b> Customer Success Manager</p><p><b>BC :</b> Business Consultant</p><p><b>MY : </b>Malaysia</p><p><b>Procedure</b></p><p><b>1. </b>When a merchant verbally agrees to proceed with the StoreHub system, BC will move the Salesforce Opportunity to Verbal Confirmation Stage.</p><p><b>2.</b> Merchant can make either a down payment or full payment via Chargebee or Online Banking:</p><p><b>2.1 Chargebee</b></p><ul><li><p>BC to submit a Zendesk ticket to Care to proceed charging in Chargebee</p></li><li><p>BC to capture payment details in Salesforce</p></li></ul><p><b>2.2 Online Banking</b></p><ul><li><p>BC to create and activate order in Salesforce</p></li><li><p>Invoice will be automatically generated in XERO</p></li><li><p>BC to update contact information and payment slip in XERO invoice, before submitting invoice for approval</p></li><li><p>Finance will approve the payment and XERO invoice</p></li></ul><p><b>3.</b> If merchant only made partial payment (software only), BC to move Salesforce opportunity to Paid Subscription Stage, and follow up the remaining payment with merchant.</p><p><b>4.</b> If merchant has made full payment, BC to move Salesforce opportunity to Close - Ready to Onboard. Then, send a Hands-off WhatsApp / Line / Viber message to merchant.</p><p><b>5.</b> ONB CSM will proceed to onboard merchant. Refer to the Success Onboarding process for elaboration:</p><p><b>5.1 <a href="https://support.storehub.com/hc/en-us/articles/1500002223381" target="_blank" class="intercom-content-link">Onboarding Playbook</a></b></p><ul><li><ul><li><ul><li><p><a href="https://support.storehub.com/hc/en-us/articles/1500002234362" target="_blank" class="intercom-content-link">Welcome Call</a></p></li><li><p><a href="https://support.storehub.com/hc/en-us/articles/1500002175321" target="_blank" class="intercom-content-link">Check In Call (Account Creation and Account)</a></p></li><li><p><a href="https://support.storehub.com/hc/en-us/articles/360062584113" target="_blank" class="intercom-content-link">Check In Call (Account Set Up)</a></p></li><li><p><a href="https://support.storehub.com/hc/en-us/articles/1500002343662" target="_blank" class="intercom-content-link">Hardware Delivery &amp; Installation</a></p></li></ul></li></ul></li></ul><p><b>5.2 <a href="https://support.storehub.com/hc/en-us/articles/1500002511642" target="_blank" class="intercom-content-link">Graduation Playbook</a> [MY only]</b></p><ul><li><ul><li><ul><li><p><a href="https://support.storehub.com/hc/en-us/articles/1500002184061" target="_blank" class="intercom-content-link">Pre-Go Live Call</a></p></li><li><p><a href="https://support.storehub.com/hc/en-us/articles/360060793294" target="_blank" class="intercom-content-link">Post-Go Live Call</a></p></li></ul></li></ul></li></ul><p><b>5.3 <a href="https://support.storehub.com/hc/en-us/articles/360062588993" target="_blank" class="intercom-content-link">Handover to Renewals Team</a></b><b> [MY only]</b></p><p><a href="#Return" target="_blank" class="intercom-content-link"><i>(Return to top)</i></a></p><p><b>Revision History</b></p><div class="intercom-interblocks-table-container"><table role="presentation"><tbody><tr><td><p><b>Revision Date</b></p></td><td><p><b>Section</b></p></td><td><p><b>Details of Change</b></p></td></tr><tr><td><p>24-Feb-2021</p></td><td><p>NEW</p></td><td></td></tr><tr><td><p>29-Jul-2021</p></td><td><p>Article content</p></td><td><p>Changed name from Growth Team to Customer Renewals Team</p></td></tr></tbody></table></div><p><a href="#Return" target="_blank" class="intercom-content-link"><i>(Return to top)</i></a></p>
+```

@@ -1,0 +1,23 @@
+# [ALL] Beep : Customer Refund or Compensation
+
+## Article metadata
+
+| Field | Value |
+|---|---|
+| Article ID | `5727422` |
+| Public URL | https://care.storehub.com/en/articles/5727422-all-beep-customer-refund-or-compensation |
+| State | **published** |
+| Locale | en |
+| Created in Intercom | 2021-11-12 09:33 UTC |
+| Last updated in Intercom | 2026-03-13 03:55 UTC |
+| Cached at | 2026-05-21 11:47 UTC |
+
+## FIN performance (last 6 months)
+
+_FIN has not cited this article in the last 6 months._
+
+## Body
+
+```html
+<p><b>Effective Date: </b>21-May-2021</p><p><b>Prepa</b><b>red by: </b>Brenda Chan</p><p><b>Purpose and Scope</b></p><ul><li><p>The purpose of this article is to share how and when does a player process a refund or compensation request from customers who ordered from Beep Delivery</p></li></ul><p><b>Responsibilities</b></p><ul><li><p>Players servicing Beep merchants or customers will be utilizing this article.</p></li><li><p>This article is owned by Customer Service Team Lead.</p></li></ul><p><b>Procedure</b></p><p><b>1.</b> Before processing the refund or compensation to the customer, identify the order type and cancellation type:</p><div class="intercom-interblocks-table-container"><table role="presentation"><tbody><tr><td><p><b>Order Type</b></p></td><td><p><b>Cancellation Type</b></p></td><td><p><b>Next Action</b></p></td></tr><tr><td><p>Live Order</p></td><td><p>- Merchant has not prepared the food</p><p>- Cancel action via IST Order details</p></td><td><p>No action needed.</p><p>Automatic refund in original payment method</p><p><i>(refer point 2 for SLA)</i></p></td></tr><tr><td><p>- Merchant has not prepared the food</p><p>- Cancel order transaction via IST ticket</p></td></tr><tr><td><p>- Merchant has prepared the food</p><p>- Customer wants to cancel order &amp; refund</p></td><td><p><i>Either of the following:</i></p><p><b>a.</b> Manual refund to customer via submit <a href="https://support.storehub.com/hc/en-us/articles/360054986634--ALL-Care-IST-Send-Voucher-to-Customer" target="_blank" class="intercom-content-link">"Send Voucher to Customer"</a> in IST</p><p><b>b.</b> Manual refund to customer via online banking by submitting the <a href="https://form.jotform.com/210314610614440" target="_blank" class="intercom-content-link">Finance Request Form</a> here and it will be processed within 7 working days</p><p><b>c.</b> Cancel order transaction &amp; automatic refund in original payment method to customer. Then, manual refund to merchant via submit <a href="https://support.storehub.com/hc/en-us/articles/360062976113--ALL-Care-IST-Payout-Adjustment" target="_blank" class="intercom-content-link">"Payout Adjustment</a>" in IST.</p></td></tr><tr><td><p>Post Order</p></td><td><p>- Order completed</p><p>- Item "damaged" or "missing"</p></td><td><p><i>Either of the following:</i></p><p><b>a.</b> Manual refund to customer via submit <a href="https://support.storehub.com/hc/en-us/articles/360054986634--ALL-Care-IST-Send-Voucher-to-Customer" target="_blank" class="intercom-content-link">"Send Voucher to Customer"</a> in IST</p><p><b>b.</b> Manual refund to customer via online banking by submitting the <a href="https://form.jotform.com/210314610614440" target="_blank" class="intercom-content-link">Finance Request Form</a> here and it will be processed within 7 working days</p></td></tr></tbody></table></div><p><b>2. Automatic refund in original payment method SLA</b></p><div class="intercom-interblocks-table-container"><table role="presentation"><tbody><tr><td><p><b>Payment Type</b></p></td><td><p><b>Process</b></p></td></tr><tr><td><p>Credit Card</p></td><td><p>Automatically processed within 14 working days</p></td></tr><tr><td><p>Ewallet (Grab, TnG, Boost)</p></td><td><p>Automatically processed within 24 hours</p></td></tr><tr><td><p>Online Banking</p></td><td><p>Automatically processed within 7 working days</p></td></tr></tbody></table></div><p><b>3. For manual refund or compensation via voucher or online banking amount, <a href="https://support.storehub.com/hc/en-us/articles/360063358833" target="_blank" class="intercom-content-link">refer to player empowerment compensation guide here</a>.</b></p><p><a href="#Return" target="_blank" class="intercom-content-link"><i>(Return to top)</i></a></p><p><b>Revision History</b></p><div class="intercom-interblocks-table-container"><table role="presentation"><tbody><tr><td><p><b>Revision Date</b></p></td><td><p><b>Section</b></p></td><td><p><b>Details of Change</b></p></td></tr><tr><td><p>21-May-2021</p></td><td><p>NEW</p></td><td></td></tr></tbody></table></div><p><a href="#Return" target="_blank" class="intercom-content-link"><i>(Return to top)</i></a></p>
+```

@@ -1,0 +1,23 @@
+# Supported Countries / Change of Country Request
+
+## Article metadata
+
+| Field | Value |
+|---|---|
+| Article ID | `5727277` |
+| Public URL | https://care.storehub.com/en/articles/5727277-supported-countries-change-of-country-request |
+| State | **published** |
+| Locale | en |
+| Created in Intercom | 2021-11-12 09:32 UTC |
+| Last updated in Intercom | 2026-03-13 03:54 UTC |
+| Cached at | 2026-05-21 11:47 UTC |
+
+## FIN performance (last 6 months)
+
+_FIN has not cited this article in the last 6 months._
+
+## Body
+
+```html
+<p><b>Introduction</b></p><p>This guide is for Customer Care agents to use when faced with customers who want to change their country because it is not included in the current list of supported countries.<br><br><b>Remember</b>: Leads can create a trial account with any country to test out the system before subscribing.</p><p><b>Conditions of Use</b><br><br>If leads are happy with the trial and have already paid and become customers, the Product team can help change their BackOffice country to the one they want to operate in. This country must be a country that is not already included in the list of supported countries.<br><br>The request can be made by <a href="https://support.storehub.com/hc/en-us/articles/360011633273-JIRA-How-to-Create-Tickets" target="_blank" class="intercom-content-link">making a JIRA ticket</a> and specifying the request as a change of country.<br><br>This is the current list of supported countries:<br>​</p><p><b>How to send a JIRA for Requesting Change of Country</b></p><p>To create a JIRA ticket for supported countries, follow the steps below:<br><br><b>Step 1</b>.<br>Ensure you are logged in by clicking on the silhouette icon.<br>If you see 'Log Out', that means you're logged in.<br><br>​</p><p><b>Step 2</b>.<br>Click on Bug Issues.<br><br>​</p><p><br><br><b>Step 3</b>.<br>ALL fields must be filled in unless stated as 'Optional'.<br>Click the circular ( i ) icons for instructions.<br><br><i><b>Title</b></i><br><i>An example: 'Request for Change of Country: Afghanistan'</i></p><p><b><i>PIC (Person in Charge)</i></b><br><i>enter the name(s) of internal agent(s) involved for this ticket. Ensure it is the same format every time.<br></i>e.g. Angela, Justin, <b>not</b> AnGELa, justin <br><br><i><b>Customer's Account Name</b></i><br><i>enter the affected account name(s) exactly as in ChargeBee</i><br><br><i><b>Customer Login Details</b></i><br><i>enter the email and password to log into the account</i><br><br><i><b>Labels</b></i><br><i>Since this is a BackOffice change, use 'SBO'<br><br></i><i><b>Priority</b></i><br><i>P4</i><br><br><i><b>Issue Type</b></i><br><i>Request</i><br><br><i><b>Frequency</b></i><br><i>select how many users the issue affects</i><br><br><i><b>Environment</b></i><br><i>type in BackOffice and press 'Enter'</i><br><br><i><b>Steps to Reproduce</b></i><br><i>Specify this is a request for 'Change of country'</i><br><br><i><b>Actual Result</b></i><br><i>Specify this is a request for 'Change of country'</i><br><br><i><b>Expected Result</b></i><br><i>Specify this is a request for 'Change of country'</i></p><p><i><b>Source URL (optional)</b></i><br><i>enter the customer's exact BackOffice URL</i><br><i>e.g. <a href="https://abc.storehubhq.com/" target="_blank" class="intercom-content-link">https://abc.storehubhq.com/</a></i><br><br><i><b>Attachment (optional)</b></i><br><br><i><b>Additional Remark (optional)</b></i><br><i>enter any additional remarks that the Dev team may find useful</i></p><p><i><b>QA Remarks</b></i><br><i>select 'Other' in the meantime, as this field is currently set as mandatory to be filled in</i><br><br><b>Step 4</b>.<br>Press '<b>Create</b>'.<br>The next page will show you the submitted ticket's summary.<br><br>If you need to update the ticket with new notes or to leave a comment, type your text in '<b>Add a comment</b>'.<br><br>​</p><p><br><br>That's it. You will be required to check on the status manually (since the Product team will leave a comment and/or change the ticket status).</p><p><b>Tracking Tickets</b></p><p>To track or view tickets, there are <b>2 ways</b> to do so:<br><br><b>Method 1</b>. <br>Go to <a href="https://storehub.atlassian.net/projects/PS/queues/" target="_blank" class="intercom-content-link">this link</a> and tap on the arrow next to '<b>Queues</b>'.<br><br>From here, you can drag the pane to expand the <b>Queues</b> section and click the different <b>Statuses</b>:</p><p><br><br><b>Method 2</b>. <br>Go to <a href="https://storehub.atlassian.net/secure/RapidBoard.jspa?rapidView=2" target="_blank" class="intercom-content-link">this link</a> and find the tickets at '<b>Kanban Board</b>'.</p>
+```

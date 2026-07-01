@@ -1,0 +1,54 @@
+# Sales By Variants
+
+## Article metadata
+
+| Field | Value |
+|---|---|
+| Article ID | `5726856` |
+| Public URL | https://care.storehub.com/sv/articles/5726856-sales-by-variants |
+| State | **published** |
+| Locale | en |
+| Created in Intercom | 2022-10-04 02:55 UTC |
+| Last updated in Intercom | 2026-03-13 04:00 UTC |
+| Cached at | 2026-05-21 11:47 UTC |
+
+## FIN performance (last 6 months)
+
+_FIN has not cited this article in the last 6 months._
+
+## Description
+
+Understand and customize your sales report by variants.
+
+## Body
+
+```html
+<h1 id="h_c69ffcc5f5"><b>Introduction</b></h1><p class="no-margin"></p>
+<p class="no-margin">This article is to guide you on what the Sales by Variants reports are and examples of key data you may want to view. This report can be found in your <b>BackOffice</b> &gt; <b>Reports &gt; Sales.</b></p><p class="no-margin"></p>
+<hr><p class="no-margin"></p>
+<h1 id="h_7023e6763b"><b>Quick Links</b></h1><ul><li><p class="no-margin"><a href="#h_3144783e22" target="_blank" class="intercom-content-link">Sales by Variants</a></p></li><li><p class="no-margin"><a href="#h_74f74a70a7" target="_blank" class="intercom-content-link">Customization Options</a></p><ul><li><p class="no-margin"><a href="#h_336928ffb2" target="_blank" class="intercom-content-link">Date Picker</a></p></li><li><p class="no-margin"><a href="#h_5fb5acdf55" target="_blank" class="intercom-content-link">Filters</a></p></li><li><p class="no-margin"><a href="#h_32f1ea43e3" target="_blank" class="intercom-content-link">Group by</a></p></li></ul></li><li><p class="no-margin"><a href="#h_0ee212aef0" target="_blank" class="intercom-content-link">How to read Sales by Variants report</a></p><p class="no-margin"></p>
+<p class="no-margin"></p>
+</li></ul><hr><h1 id="h_34ae3c9d94"><br><b>Sales by Variants</b></h1><p class="no-margin"></p>
+<p class="no-margin">You can use this report to determine which variants sell better than others.</p><ul><li><p class="no-margin">For example, retailers can find out what sizes sell the most or what colors are more popular. F&amp;B owners can find out which sides sell the most, if they have common sides across multiple dishes.</p></li><li><p class="no-margin">Using this information, you can then determine the colors / sizes / ingredients to stock up on.</p></li></ul><p class="no-margin"></p>
+<p class="no-margin"><i><a href="#h_789f848d50" target="_blank" class="intercom-content-link">(Back to top)</a></i></p><hr><p class="no-margin"></p>
+<h1 id="h_f85c6ccb8d"><b>Customization Options</b></h1><p class="no-margin"></p>
+<p class="no-margin">Let's explore the customizations you can do with these new reports.</p><p class="no-margin"></p>
+<h2 id="h_a3d11fa9f2"><b>Date Picker</b></h2><ul><li><p class="no-margin">All sales report can be filtered based on dates.</p></li><li><p class="no-margin"><b>By default, the dates will show month to date.</b></p></li><li><p class="no-margin">If you would like to edit this, simply click on the dates located on the top right.</p></li><li><p class="no-margin">You can select 'By period / Custom dates'.</p></li></ul><p class="no-margin"><b>Example: </b>For the year 2020, you can only access data of year 2019 and 2020.</p><p class="no-margin"></p>
+<div class="intercom-container"><img src="https://storehub-6d579e8d80eb.intercom-attachments-1.com/i/o/417857739/2082e01620d40381bbb68f78/_INTERNAL__Reports_2_-_Elaine_New_0_-_Google_Slides_-_Vivaldi.png?expires=1779408000&amp;signature=28109d315193aa58106334e1e996a565454bd5fd1e13f4f2dc97eec55746ca46&amp;req=cCEgHsx5moJWFb4V1XW4gRuTG2m1B6qUQxufZH1xqVlmRCfqA0vRdgno8exL%0AkU%2BdlmVQMOlVZx3tzQxqqzNdXg%3D%3D%0A" alt="_INTERNAL__Reports_2_-_Elaine_New_0_-_Google_Slides_-_Vivaldi.png"></div><p class="no-margin">Note:</p><ul><li><p class="no-margin"><b>Our system will only store sales data for 2 years. Cancelled transactions will not be included in the report. Refunded transactions will be included in the report.</b></p></li><li><p class="no-margin">If you would like to get your store's sales data before 2019, <b>kindly refer to All Transactions report.</b></p></li></ul><p class="no-margin"><i><a href="#h_789f848d50" target="_blank" class="intercom-content-link">(Back to top)</a></i></p><hr><p class="no-margin"></p>
+<h2 id="h_59459235c7"><b>Filters</b></h2><ul><li><p class="no-margin">You can now filter the sales report based on these following attributes. However, there will be a predefined list of attributes for each report.</p></li><li><p class="no-margin"><b>More than 1 filter can be applied for the same report.</b></p></li><li><p class="no-margin">Select the Field name, determine the condition to be 'is / is not', and then key in the Field Value.</p></li></ul><p class="no-margin"><b>Example</b>: If you would like to find out how many <b><i>Dress</i></b> (Category) that your store <b><i>Heaven Within You</i></b> (Store Name) sold, manage your filters as below:</p><p class="no-margin"></p>
+<div class="intercom-container"><img src="https://storehub-6d579e8d80eb.intercom-attachments-1.com/i/o/417857754/f320ed7a825c86f44337f1b5/StoreHub_-_Updated_Reports_-_Google_Slides_-_Vivaldi.png?expires=1779408000&amp;signature=d72d46cbef79e455a08974ce3fe382a4f4addffbe72898ab6073e2c091b27d8e&amp;req=cCEgHsx5moRbFb4V1XW4gZH3%2FPbkkua46z%2Biq0PzHFm6Wu%2B4KUhyuTqyd%2Fz7%0A8HdsUUI%2FKo7XfQ%2BWZDvF%2FmAcQQ%3D%3D%0A" alt="StoreHub_-_Updated_Reports_-_Google_Slides_-_Vivaldi.png"></div><p class="no-margin"></p>
+<p class="no-margin"><i><a href="#h_789f848d50" target="_blank" class="intercom-content-link">(Back to top)</a></i></p><hr><p class="no-margin"></p>
+<h2 id="h_3a1b27f89f"><b>Group By</b></h2><ul><li><p class="no-margin">You can now <b>Group certain variables together to view the report</b>. However, there will be a predefined list of variables for each report.</p></li><li><p class="no-margin"><b>More than 1 variable can be applied for the same report.</b></p></li></ul><p class="no-margin"><b>Example: </b>If you would like to find out what are the peak hours in all your stores, manage your group by variables as below:</p><p class="no-margin"></p>
+<div class="intercom-container"><img src="https://storehub-6d579e8d80eb.intercom-attachments-1.com/i/o/417857765/f255d92844f45d7290af138c/StoreHub_-_Updated_Reports_-_Google_Slides_-_Vivaldi.png?expires=1779408000&amp;signature=7d58e00bfe46508393a86891fb3133451c5493e8edb221a7ba8d1266ae9cb976&amp;req=cCEgHsx5modaFb4V1XW4gZXXSAF5dPOIU7zje%2BHC6poaWKtpsIVQaKMJPBKw%0AUeR9BjJHbI8RHukhPJJww4fMoA%3D%3D%0A" alt="StoreHub_-_Updated_Reports_-_Google_Slides_-_Vivaldi.png"></div><p class="no-margin"></p>
+<p class="no-margin"></p>
+<p class="no-margin"><i><a href="#h_789f848d50" target="_blank" class="intercom-content-link">(Back to top)</a></i></p><p class="no-margin"></p>
+<hr><h1 id="h_26d087bb9c"><b>How to read Sales by Variants report</b></h1><p class="no-margin">Here's the breakdown of Sales by Variants report with examples:</p><p class="no-margin"></p>
+<p class="no-margin">Example:</p><p class="no-margin"></p>
+<p class="no-margin"><b>Product: Boba Milk Tea</b> (Default price - RM 10)</p><p class="no-margin">There are 2 variants under the product</p><p class="no-margin"><b>Variant 1</b> : <b>Size</b> (Variants options: Small / Large (Extra RM 5)</p><p class="no-margin"><b>Variant 2</b>: <b>Milk</b> ((Variants options: Full cream milk / Soy Milk)</p><p class="no-margin"></p>
+<div class="intercom-container"><img src="https://downloads.intercomcdn.com/i/o/485455863/a5f5a1ef734c06e7217512b0/Screenshot+2022-03-24+at+5.42.46+PM.png?expires=1779408000&amp;signature=d013aa05a2f6c5a70a430c4ca3a41d65f1cca96787548f9f3ab006c3765e05fd&amp;req=cCgiEsx7lYdcFb4V1XW4gdU5l09fvHnirZE5PSsvMdzAW3txtZD7X0Z6zdKc%0A9gE9YXnp960yTKW%2F1fg8s968qg%3D%3D%0A"></div><p class="no-margin">Customer has purchased 1 Boba Milk Tea (Small, Full cream milk)</p><p class="no-margin"><b>Total Sales</b> for Boba Milk Tea will be RM 10</p><p class="no-margin"></p>
+<div class="intercom-container"><img src="https://downloads.intercomcdn.com/i/o/485456002/e62ccf1937c6e9002ae8114f/Screenshot+2022-03-24+at+5.41.28+PM.png?expires=1779408000&amp;signature=ff034888a6d95e9b0b56ac8ded5f2b32021e4056f367251947b2d2fba833322c&amp;req=cCgiEsx4nYFdFb4V1XW4gUCVaJMzCJG595P%2F9Si6ky5TZSomaPcdDRnPoDi4%0AOUs%2BJqVC%2FLOUCH7IDVUsNoV5LA%3D%3D%0A"></div><p class="no-margin">This is how you may read the variant report:</p><ul><li><p class="no-margin"><b>Variant Group Name</b> : Product Variants</p></li><li><p class="no-margin"><b>Variants Options</b> : Options under each variant group</p></li><li><p class="no-margin"><b>Total Variant Options</b> : Total times of variants appeared in transactions (It is not the same as quantity of item sold)</p></li><li><p class="no-margin"><b>Total Sales</b> : Total Sales based on total times variants appeared in transactions (Included <b>Itemised discount &amp; Tax</b>, Not including <b>Rounding</b> &amp; <b>Full Bill discount</b>)</p></li><li><p class="no-margin"><b>Total Sale Returned</b>: Total Sales returned based on total times variants appeared in transactions</p></li><li><p class="no-margin"><b>Total Discount</b> : Itemised discount that has been given on products (Not including <b>Full Bill discount</b> &amp; <b>Tax</b>)</p></li><li><p class="no-margin"><b>Discount</b> : Discount/Subtotal x 100% (Subtotal can only be found in All transactions report)</p><p class="no-margin"></p>
+</li></ul><div class="intercom-container"><img src="https://downloads.intercomcdn.com/i/o/485453995/b190b39f640f0153b4347384/Screenshot+2022-03-24+at+5.39.19+PM.png?expires=1779408000&amp;signature=e2788d7ac9b7aa017ea83e1daa7202bd49586936247546d9567063a4c70a207b&amp;req=cCgiEsx9lIhaFb4V1XW4gaVJ5%2FK51ZbvUgNGeQYB0KHqZsT%2BXsU1sy9sy%2F5T%0APfwhMeR%2FCXpDIcPi6%2FpIWHIaLA%3D%3D%0A"></div><p class="no-margin">Unlike <b>Sales by Variants</b>, <b>Sales by product </b>is showing Total sales based on product sold.</p><p class="no-margin"></p>
+<div class="intercom-container"><img src="https://downloads.intercomcdn.com/i/o/485486131/e09834892fd5690f3d09c6da/Screenshot+2022-03-24+at+5.21.05+PM.png?expires=1779408000&amp;signature=6c91afd30c6a2a3d8f2ba5a2fbd326c576a32ba55ada591131c4e2e9a417596a&amp;req=cCgiEsF4nIJeFb4V1XW4gXymVBicObrigJqe1TB2WbIqkcZWxLX7zTrvQtoU%0AxhfSL9nCNn7rnTrmkqb2t7rLAg%3D%3D%0A"></div><p class="no-margin"></p>
+<h1 id="h_7e4f72b0c8"><b>Important Note:</b></h1><ul><li><p class="no-margin">Sales by Variants report track total number of variants (Total times of variants appeared). However a variant is not considered as a product (For e.g.: A product can have more than 1 variant), hence “total variant under a product sold” is not tracked in Sales by Variants report, but in Sales by Product report.</p></li></ul><p class="no-margin"></p>
+<p class="no-margin"><i><a href="#h_789f848d50" target="_blank" class="intercom-content-link">(Back to top)</a></i></p>
+```
